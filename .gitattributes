@@ -1,0 +1,2 @@
+# JSON data snapshots are hashed byte-for-byte; never rewrite LF as CRLF.
+*.json text eol=lf
