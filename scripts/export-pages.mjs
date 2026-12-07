@@ -1,0 +1,63 @@
+import {readdir,readFile,writeFile,mkdir,copyFile,stat} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const source=path.join(root,'public/prototypes/lenina-2d');
+const target=path.join(root,'artifacts/github-pages');
+const repo='https://github.com/wolfiejustfine/vladikavkaz-mira';
+const live='https://wolfiejustfine.github.io/vladikavkaz-mira/';
+await mkdir(target,{recursive:true});
+let bytes=0,files=0;
+for(const entry of await readdir(source,{withFileTypes:true})){
+  if(!entry.isFile()||!['.js','.json','.html','.css','.webp'].includes(path.extname(entry.name)))continue;
+  const src=path.join(source,entry.name),dest=path.join(target,entry.name);
+  if(!entry.name.endsWith('.webp')){
+    let text=await readFile(src,'utf8');
+    if(/gh[pousr]_[A-Za-z0-9_]{20,}|AIza[A-Za-z0-9_-]{25,}|sk-[A-Za-z0-9_-]{20,}|BEGIN .*PRIVATE KEY/.test(text))throw new Error('Credential-like content in '+entry.name);
+    if(entry.name==='index.html')text=text.replace('href="../../favicon.svg"','href="./favicon.svg"').replace('href="../../"','href="./index.html"').replace('<a class="compare" href="../../?view=iso">Сравнить с 3D <span>↗</span></a>','<a class="compare" href="'+repo+'" target="_blank" rel="noopener noreferrer">Проект на GitHub <span>↗</span></a>').replace('<meta name="theme-color"','<meta name="description" content="Изометрическая прогулка по проспекту Мира во Владикавказе: площадь Ленина, исторические фасады и поездка на трамвае. Игра для компьютера и телефона.">\n  <meta name="theme-color"');
+    if(entry.name==='asset-manifest.json')text=text.replaceAll('public/data/detail-sources.json','detail-sources.json');
+    await writeFile(dest,text);
+  }else await copyFile(src,dest);
+  bytes+=(await stat(dest)).size;files++;
+}
+await copyFile(path.join(root,'public/favicon.svg'),path.join(target,'favicon.svg'));
+await copyFile(path.join(root,'public/data/LICENSE.txt'),path.join(target,'GEODATA-LICENSE.txt'));
+await copyFile(path.join(root,'public/data/detail-sources.json'),path.join(target,'detail-sources.json'));
+await writeFile(path.join(target,'.nojekyll'),'');
+await writeFile(path.join(target,'README.md'),`# Владикавказ — прогулка по проспекту Мира
+
+[**Играть в браузере**](${live})
+
+Игра для компьютера и смартфона, без регистрации и установки. Старт — площадь Ленина. Стилизованные фасады, аллея, конструктор зданий, мини-карта и поездка на трамвае со звуком. По аллее гуляют прохожие, четыре NPC предлагают разговоры и поручения. В журнале — активное задание, выполненные поручения, поиск персонажей и коллекция из пяти значков.
+
+| Действие | Управление |
+|---|---|
+| Ходьба | WASD / стрелки |
+| Бег | Shift |
+| Осмотреть / сесть в трамвай / выйти | E |
+| Заказать выход на следующей остановке | E во время движения |
+| Сменить ракурс | Q |
+| Вернуться на площадь | R |
+| Журнал заданий и значки | J |
+| Масштаб | Колесо мыши / + / − |
+| Пауза | Esc |
+
+Звук запускается после первого нажатия. Кнопка звуков города выключает фон и эффекты. На телефоне: джойстик слева для движения, кнопка справа для взаимодействия. Она меняется на «Сесть», «Выйти» или «Следующая остановка» рядом с трамваем и в поездке. Масштаб — кнопки +/−, смена ракурса и звук — в меню. Меню → Журнал открывает поручения и вкладку «Значки». Поддерживаются вертикальный и горизонтальный экран. Проверено в браузерной эмуляции сенсорного устройства; производительность зависит от телефона.
+
+Прогресс поручений и значков сохраняется в браузере на этом устройстве. Награда выдаётся после осмотра нужного места и возвращения к NPC. Четыре значка — за поручения, пятый — за все четыре. Кнопка «На карте: имя» в журнале отмечает персонажа; если он далеко, мини-карта показывает стрелку у края.
+
+## Локальный запуск
+
+Это статический сайт на Canvas 2D, без npm-зависимостей. Запустите в этой папке HTTP-сервер, например: python -m http.server 8000. Откройте http://localhost:8000/ (открытие HTML через file:// не поддерживается).
+
+## Публикация
+
+GitHub Pages публикует корень ветки main. Изменения становятся доступны после успешного развёртывания Pages. .nojekyll отключает обработку Jekyll.
+
+## Источники
+
+Географические данные — © OpenStreetMap contributors, ODbL 1.0: GEODATA-LICENSE.txt и https://www.openstreetmap.org/copyright. Контуры и координаты распространяются в district.json и avenue-data.js. Архитектура и окружение — стилизованная реконструкция с оценочными деталями, не точная съёмка. Источники фасадов: facades.json; площади, аллеи и трамвая: файлы *-sources.json. Фотографии-референсы и изображения карт в игру не включены. Звуки синтезируются локально через Web Audio.
+
+Публикация не устанавливает новую лицензию на авторский код и графику; лицензия ODbL относится к геоданным.
+`);
+console.log(JSON.stringify({target,files,bytes,live}));

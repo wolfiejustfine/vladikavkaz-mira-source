@@ -1,0 +1,125 @@
+{
+  "source": "scripts/blender/render-cozy-flowers.py",
+  "assets": {
+    "flower-0-sw": {
+      "anchor": [
+        36.99904441833496,
+        45.003435134887695
+      ],
+      "pixelsPerMeter": 68.57142857142857,
+      "view": -1,
+      "variant": 0,
+      "size": [
+        70,
+        60
+      ],
+      "file": "cozy-flower-0-sw.webp",
+      "sha256": "973fb213b54a75aaee3e84d52f843bf6664e45bc0c7f1c070e727c7b4e29b927"
+    },
+    "flower-0": {
+      "anchor": [
+        39.00094985961914,
+        48.003435134887695
+      ],
+      "pixelsPerMeter": 68.57142857142857,
+      "view": 1,
+      "variant": 0,
+      "size": [
+        80,
+        60
+      ],
+      "file": "cozy-flower-0.webp",
+      "sha256": "d52e98c5fccd321397f6b41a2c42e7e94d0882f0fe2820aeaefe69984964549a"
+    },
+    "flower-1-sw": {
+      "anchor": [
+        36.99904441833496,
+        45.003435134887695
+      ],
+      "pixelsPerMeter": 68.57142857142857,
+      "view": -1,
+      "variant": 1,
+      "size": [
+        70,
+        60
+      ],
+      "file": "cozy-flower-1-sw.webp",
+      "sha256": "df17d3395cf7e8ac57d5baa0e97e899b9d43a9e7154a8f535144f3458cacb2c3"
+    },
+    "flower-1": {
+      "anchor": [
+        39.00094985961914,
+        48.003435134887695
+      ],
+      "pixelsPerMeter": 68.57142857142857,
+      "view": 1,
+      "variant": 1,
+      "size": [
+        80,
+        60
+      ],
+      "file": "cozy-flower-1.webp",
+      "sha256": "9e7757fcda4d673794381dae5951a7847ccc3513769e0e427376d5504dd4566d"
+    },
+    "flower-2-sw": {
+      "anchor": [
+        36.99904441833496,
+        45.003435134887695
+      ],
+      "pixelsPerMeter": 68.57142857142857,
+      "view": -1,
+      "variant": 2,
+      "size": [
+        70,
+        60
+      ],
+      "file": "cozy-flower-2-sw.webp",
+      "sha256": "bca33a07043c07f06d6485a2a24aae29c707de73e1f995950ac52c3b91302fdb"
+    },
+    "flower-2": {
+      "anchor": [
+        39.00094985961914,
+        48.003435134887695
+      ],
+      "pixelsPerMeter": 68.57142857142857,
+      "view": 1,
+      "variant": 2,
+      "size": [
+        80,
+        60
+      ],
+      "file": "cozy-flower-2.webp",
+      "sha256": "bc8579cc7aca004ca0dcaff657375b430aade7cd262d3b6bc951cbbae528b923"
+    },
+    "flower-3-sw": {
+      "anchor": [
+        36.99904441833496,
+        45.003435134887695
+      ],
+      "pixelsPerMeter": 68.57142857142857,
+      "view": -1,
+      "variant": 3,
+      "size": [
+        70,
+        60
+      ],
+      "file": "cozy-flower-3-sw.webp",
+      "sha256": "b70cac369f70fa282713a8c0f75d8e68bf1ac8bed502f59caa8d6049b52a4eec"
+    },
+    "flower-3": {
+      "anchor": [
+        39.00094985961914,
+        48.003435134887695
+      ],
+      "pixelsPerMeter": 68.57142857142857,
+      "view": 1,
+      "variant": 3,
+      "size": [
+        80,
+        60
+      ],
+      "file": "cozy-flower-3.webp",
+      "sha256": "6719dddd12c1f464d89ed9ccfd525161f7c8da042c043cd83128e67566bf3919"
+    }
+  }
+}

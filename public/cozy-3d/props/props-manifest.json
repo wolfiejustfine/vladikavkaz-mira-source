@@ -1,0 +1,42 @@
+{
+  "tree": {
+    "file": "tree.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "fir": {
+    "file": "fir.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "shrub": {
+    "file": "shrub.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "hedge": {
+    "file": "hedge.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "bench": {
+    "file": "bench.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "lamp": {
+    "file": "lamp.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "stop": {
+    "file": "stop.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "person-idle": {
+    "file": "person-idle.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "person-left": {
+    "file": "person-left.glb",
+    "source": "render-cozy-people-props.py"
+  },
+  "person-right": {
+    "file": "person-right.glb",
+    "source": "render-cozy-people-props.py"
+  }
+}

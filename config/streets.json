@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "stage": 5,
+  "approvalStatus": "approved-by-user-stage-05",
+  "artDirection": "Lightweight street furniture matching the approved warm low-poly district: charcoal cast metal, muted brass, timber seats, pale stone, soft green shrubs. Daytime lamps with warm glass, no per-lamp point lights.",
+  "visualTarget": "Twin-lantern cast-metal lamp, 4.6m high, combined with a 1.9m slatted timber bench; keep eye-level silhouettes readable.",
+  "palette": { "metal": "#384e50", "brass": "#aa9768", "timber": "#956b48", "stone": "#c8c5b4", "foliage": "#6d8d58", "lantern": "#eddbab" },
+  "technicalFrame": { "units": "metres", "pivot": "ground centre", "camera": "first-person 68 degrees", "renderer": "Three.js 0.187.0 WebGL2", "textureBudget": "128x128 procedural normal map for water; shared paving textures", "batching": "shared prototypes, sector-local GPU instances", "maxProps": 1400, "maxPrototypeTriangles": 4000 },
+  "placement": { "miraSpacing": 26, "riverSpacing": 30, "parkSpacing": 42, "bankPanelMeters": 3, "centralBankZ": [-430,130], "pathClearHalfWidth": 1.5 },
+  "assets": [
+    { "kind": "lamp", "collision": "cylinder r=0.22 h=4.6", "source": "original procedural geometry", "license": "project-authored" },
+    { "kind": "bench", "collision": "box 1.94 x 1.02 x 0.72", "source": "original procedural geometry", "license": "project-authored" },
+    { "kind": "planter", "collision": "cylinder r=0.68 h=0.68", "source": "original procedural geometry", "license": "project-authored" },
+    { "kind": "bin", "collision": "cylinder r=0.27 h=0.82", "source": "original procedural geometry", "license": "project-authored" },
+    { "kind": "railing", "collision": "existing continuous bank wall; visual railing above", "source": "original procedural geometry inspired by embankment photographs", "license": "project-authored" },
+    { "kind": "avenue-tree", "collision": "octagonal trunk r=0.23 h=2.6", "source": "procedural rows inside four mapped OSM green strips on Mira; not surveyed tree points", "license": "project-authored; OSM placement constraints" }
+  ],
+  "provenance": "Street furniture positions are procedural game dressing along OSM corridors, not surveyed street-object positions. Paving envelopes are an interpretation between mapped parallel pedestrian ways. Water motion is decorative, not a flow simulation.",
+  "references": [
+    "https://www.vladikavkaz-osetia.ru/news/detal.php?news=173937",
+    "https://vladikavkaz-osetia.ru/news/detal.php?news=133713",
+    "https://varandej.livejournal.com/1183921.html"
+  ]
+}

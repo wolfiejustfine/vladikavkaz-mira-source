@@ -1,0 +1,13 @@
+{
+  "id": "vladikavkaz-center",
+  "name": "Владикавказ · исторический центр",
+  "bbox": [44.672, 43.023, 44.689, 43.038],
+  "origin": { "lon": 44.68135, "lat": 43.0248 },
+  "tileSizeMeters": 200,
+  "anchors": [
+    { "id": "freedom-square", "label": "Площадь Свободы", "osmId": "way/179293468" },
+    { "id": "mira-avenue", "label": "Проспект Мира", "osmId": "way/118943552" },
+    { "id": "khetagurov-park", "label": "Парк Хетагурова", "osmId": "way/75373792" },
+    { "id": "mukhtarov-mosque", "label": "Мечеть Мухтарова", "osmId": "way/181081922" }
+  ]
+}

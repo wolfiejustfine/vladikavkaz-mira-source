@@ -1,0 +1,2349 @@
+{
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "buildings": {
+    "theatre": {
+      "file": "theatre.glb",
+      "origin": [
+        -67.0845,
+        57.590999999999994
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -30.655291335723746,
+              17.817266914482275
+            ],
+            [
+              -30.477499999999992,
+              19.935000000000002
+            ],
+            [
+              1.299500000000009,
+              16.947000000000003
+            ],
+            [
+              36.73650000000001,
+              13.215000000000003
+            ],
+            [
+              40.770500000000006,
+              10.705000000000013
+            ],
+            [
+              40.246460000000006,
+              7.204120000000017
+            ]
+          ],
+          "height": 8.4,
+          "holes": []
+        },
+        {
+          "poly": [
+            [
+              -40.24413782220131,
+              -3.4164398378846528
+            ],
+            [
+              -39.662499999999994,
+              2.7590000000000074
+            ],
+            [
+              -22.25349999999999,
+              1.4710000000000036
+            ],
+            [
+              -21.6995,
+              7.4480000000000075
+            ],
+            [
+              -31.44749999999999,
+              8.381
+            ],
+            [
+              -30.655291335723746,
+              17.817266914482275
+            ],
+            [
+              40.246460000000006,
+              7.204120000000017
+            ],
+            [
+              36.92754000000001,
+              -14.968119999999999
+            ]
+          ],
+          "height": 11.424000000000001,
+          "holes": []
+        },
+        {
+          "poly": [
+            [
+              -40.7705,
+              -9.004999999999995
+            ],
+            [
+              -40.24413782220131,
+              -3.4164398378846528
+            ],
+            [
+              36.92754000000001,
+              -14.968119999999999
+            ],
+            [
+              36.40350000000001,
+              -18.468999999999994
+            ],
+            [
+              32.80050000000001,
+              -19.934999999999995
+            ],
+            [
+              -5.2194999999999965,
+              -16.813999999999993
+            ],
+            [
+              -4.860499999999988,
+              -12.514999999999993
+            ]
+          ],
+          "height": 8.4,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "floorHeight": 4.2,
+        "wingBays": 3,
+        "windowWidth": 0.6,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#c48d82",
+          "trim": "#e9e8db",
+          "accent": "#858a95",
+          "roof": "#777e72"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        },
+        "buildingId": "theatre",
+        "template": "theatre-clock"
+      }
+    },
+    "officers": {
+      "file": "officers.glb",
+      "origin": [
+        -62.614999999999995,
+        115.29849999999999
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              21.261999999999993,
+              6.918560000000014
+            ],
+            [
+              35.550999999999995,
+              2.722500000000011
+            ],
+            [
+              29.853999999999992,
+              -21.79549999999999
+            ],
+            [
+              14.950465560372706,
+              -20.24419256991081
+            ]
+          ],
+          "height": 12,
+          "holes": []
+        },
+        {
+          "poly": [
+            [
+              -35.551,
+              -14.987499999999983
+            ],
+            [
+              -29.399,
+              21.795500000000004
+            ],
+            [
+              21.261999999999993,
+              6.918560000000014
+            ],
+            [
+              14.950465560372706,
+              -20.24419256991081
+            ]
+          ],
+          "height": 10,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "floorHeight": 4,
+        "wingBays": 8,
+        "windowWidth": 0.56,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#c8b69b",
+          "trim": "#e6ddc9",
+          "accent": "#a9967e",
+          "roof": "#7d7c6d"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": true,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        },
+        "buildingId": "officers",
+        "template": "officers-assembly"
+      }
+    },
+    "mira26": {
+      "file": "mira26.glb",
+      "origin": [
+        70.408,
+        16.871499999999997
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -9.401000000000003,
+              -11.331499999999998
+            ],
+            [
+              -7.2879799999999975,
+              -0.6167599999999993
+            ],
+            [
+              5.927821153662023,
+              -3.2230063628339085
+            ],
+            [
+              5.545999999999992,
+              -5.909499999999998
+            ],
+            [
+              3.9980000000000047,
+              -13.586499999999997
+            ]
+          ],
+          "height": 9.2,
+          "holes": []
+        },
+        {
+          "poly": [
+            [
+              -7.2879799999999975,
+              -0.6167599999999993
+            ],
+            [
+              -4.486999999999995,
+              13.586500000000001
+            ],
+            [
+              9.400999999999996,
+              11.376500000000004
+            ],
+            [
+              6.295999999999992,
+              -0.6324999999999967
+            ],
+            [
+              5.927821153662023,
+              -3.2230063628339085
+            ]
+          ],
+          "height": 8.2,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira26",
+        "template": "arcade-wing",
+        "floorHeight": 4.1,
+        "wingBays": 5,
+        "windowWidth": 0.61,
+        "windowShape": "arch",
+        "colors": {
+          "wall": "#eee7d8",
+          "trim": "#fff4df",
+          "accent": "#ccaa9b",
+          "roof": "#887a6d"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": true,
+          "parapet": true,
+          "ornament": true,
+          "rustication": false,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira28": {
+      "file": "mira28.glb",
+      "origin": [
+        64.85,
+        -12.1625
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -9.555999999999997,
+              -15.7035
+            ],
+            [
+              -7.042279999999998,
+              -1.0048599999999972
+            ],
+            [
+              6.076258568150379,
+              -3.248355504994402
+            ],
+            [
+              3.38600000000001,
+              -17.7025
+            ]
+          ],
+          "height": 8.5,
+          "holes": []
+        },
+        {
+          "poly": [
+            [
+              -7.042279999999998,
+              -1.0048599999999972
+            ],
+            [
+              -6.356719999999996,
+              3.003860000000005
+            ],
+            [
+              6.820508176969938,
+              0.750327563460786
+            ],
+            [
+              6.076258568150379,
+              -3.248355504994402
+            ]
+          ],
+          "height": 8.5,
+          "holes": []
+        },
+        {
+          "poly": [
+            [
+              -6.356719999999996,
+              3.003860000000005
+            ],
+            [
+              -3.8429999999999964,
+              17.7025
+            ],
+            [
+              9.556000000000012,
+              15.4475
+            ],
+            [
+              6.820508176969938,
+              0.7503275634607842
+            ]
+          ],
+          "height": 8.5,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira28",
+        "template": "rosette-palace",
+        "floorHeight": 4.25,
+        "wingBays": 6,
+        "windowWidth": 0.68,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#b7c5ac",
+          "trim": "#eee6cb",
+          "accent": "#8d9e86",
+          "roof": "#6d7f78"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": true,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira30": {
+      "file": "mira30.glb",
+      "origin": [
+        60.5385,
+        -39.786
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -7.697499999999998,
+              -10.208999999999996
+            ],
+            [
+              -5.244500000000002,
+              11.920000000000002
+            ],
+            [
+              7.697500000000005,
+              9.921000000000003
+            ],
+            [
+              4.747500000000002,
+              -11.920000000000002
+            ]
+          ],
+          "height": 7.8,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira30",
+        "template": "shopfront-row",
+        "floorHeight": 3.9,
+        "wingBays": 10,
+        "windowWidth": 0.58,
+        "windowShape": "segmental",
+        "colors": {
+          "wall": "#d1b99f",
+          "trim": "#f6eedc",
+          "accent": "#ad9886",
+          "roof": "#8b7b6d"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": false,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira32": {
+      "file": "mira32.glb",
+      "origin": [
+        58.1465,
+        -58.63849999999999
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -7.139500000000005,
+              -7.043500000000009
+            ],
+            [
+              -5.305500000000002,
+              8.643499999999996
+            ],
+            [
+              7.139499999999998,
+              6.93249999999999
+            ],
+            [
+              4.686499999999995,
+              -8.643500000000003
+            ]
+          ],
+          "height": 7.8,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira32",
+        "template": "arched-row",
+        "floorHeight": 3.9,
+        "wingBays": 5,
+        "windowWidth": 0.6,
+        "windowShape": "arch",
+        "colors": {
+          "wall": "#d2c6c4",
+          "trim": "#f7efde",
+          "accent": "#b4a3a0",
+          "roof": "#8a7770"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": false,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira34": {
+      "file": "mira34.glb",
+      "origin": [
+        60.28145,
+        -82.11650399999999
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -13.244549999999997,
+              -13.527136000000013
+            ],
+            [
+              -12.172622999999994,
+              -5.437493200000006
+            ],
+            [
+              9.927589585308986,
+              -8.365906130164547
+            ],
+            [
+              8.696836999999995,
+              -16.434504000000004
+            ]
+          ],
+          "height": 8.4,
+          "holes": []
+        },
+        {
+          "poly": [
+            [
+              -12.172622999999994,
+              -5.437493200000006
+            ],
+            [
+              -10.346376999999997,
+              8.344861199999983
+            ],
+            [
+              12.024427214123783,
+              5.380593229004646
+            ],
+            [
+              9.927589585308986,
+              -8.365906130164547
+            ]
+          ],
+          "height": 11.55,
+          "holes": []
+        },
+        {
+          "poly": [
+            [
+              -10.346376999999997,
+              8.344861199999997
+            ],
+            [
+              -9.274450000000002,
+              16.43450399999999
+            ],
+            [
+              2.551549999999999,
+              14.834503999999995
+            ],
+            [
+              13.244549999999997,
+              13.379503999999997
+            ],
+            [
+              12.024427214123783,
+              5.380593229004646
+            ]
+          ],
+          "height": 8.4,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira34",
+        "template": "library-mansion",
+        "floorHeight": 4.2,
+        "wingBays": 3,
+        "windowWidth": 0.57,
+        "windowShape": "arch",
+        "colors": {
+          "wall": "#b0bfc0",
+          "trim": "#edeedf",
+          "accent": "#8c9e9f",
+          "roof": "#837c76"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira36": {
+      "file": "mira36.glb",
+      "origin": [
+        56.5701435,
+        -107.99732
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -12.408143500000001,
+              -9.342680000000001
+            ],
+            [
+              -9.533243499999998,
+              12.353679999999997
+            ],
+            [
+              12.408143499999994,
+              9.446312000000006
+            ],
+            [
+              9.082856500000005,
+              -12.353679999999997
+            ]
+          ],
+          "height": 7.4,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira36",
+        "template": "panelled-row",
+        "floorHeight": 3.7,
+        "wingBays": 9,
+        "windowWidth": 0.57,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#d6b9b3",
+          "trim": "#f0e6d9",
+          "accent": "#b49b99",
+          "roof": "#897d74"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": false,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira38": {
+      "file": "mira38.glb",
+      "origin": [
+        60.2375,
+        -133.0155
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -19.661499999999997,
+              -9.420500000000004
+            ],
+            [
+              -16.075499999999998,
+              15.6755
+            ],
+            [
+              -4.1924999999999955,
+              14.153500000000008
+            ],
+            [
+              -5.227499999999999,
+              5.243499999999997
+            ],
+            [
+              -7.028499999999994,
+              -5.4435
+            ],
+            [
+              7.5105000000000075,
+              -8.098500000000001
+            ],
+            [
+              8.724500000000006,
+              3.599500000000006
+            ],
+            [
+              19.661500000000004,
+              2.1995000000000005
+            ],
+            [
+              19.03450000000001,
+              -1.9994999999999834
+            ],
+            [
+              16.9645,
+              -15.6755
+            ]
+          ],
+          "height": 9.3,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira38",
+        "template": "glazed-bays",
+        "floorHeight": 4.2,
+        "wingBays": 4,
+        "windowWidth": 0.58,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#d4d2c5",
+          "trim": "#eeeadb",
+          "accent": "#aaa99c",
+          "roof": "#8c8c82"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira40": {
+      "file": "mira40.glb",
+      "origin": [
+        56.468999999999994,
+        -161.3
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -20.732999999999997,
+              -15.685999999999979
+            ],
+            [
+              -15.892999999999994,
+              18.864000000000004
+            ],
+            [
+              20.733000000000004,
+              12.609000000000009
+            ],
+            [
+              19.55900000000001,
+              5.088000000000022
+            ],
+            [
+              1.6210000000000093,
+              7.666000000000025
+            ],
+            [
+              -2.542999999999992,
+              -18.863999999999976
+            ]
+          ],
+          "height": 8.6,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira40",
+        "template": "corner-turret",
+        "floorHeight": 4.3,
+        "wingBays": 7,
+        "windowWidth": 0.5,
+        "windowShape": "segmental",
+        "colors": {
+          "wall": "#c4cda6",
+          "trim": "#f3eddf",
+          "accent": "#9eab8c",
+          "roof": "#8c9692"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": true
+        }
+      }
+    },
+    "mira42": {
+      "file": "mira42.glb",
+      "origin": [
+        41.824,
+        -216.2745
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -10.390999999999998,
+              -9.870500000000021
+            ],
+            [
+              -7.213000000000001,
+              10.059499999999986
+            ],
+            [
+              -5.436,
+              11.170499999999976
+            ],
+            [
+              -2.2659999999999982,
+              11.54849999999999
+            ],
+            [
+              10.391000000000005,
+              9.126499999999993
+            ],
+            [
+              8.671,
+              0.7494999999999834
+            ],
+            [
+              3.9040000000000035,
+              1.6714999999999804
+            ],
+            [
+              1.4750000000000014,
+              -11.548500000000018
+            ]
+          ],
+          "height": 8.3,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira42",
+        "template": "twin-oculus",
+        "floorHeight": 4.15,
+        "wingBays": 6,
+        "windowWidth": 0.56,
+        "windowShape": "segmental",
+        "colors": {
+          "wall": "#c4c5a2",
+          "trim": "#f3ecdc",
+          "accent": "#b58f80",
+          "roof": "#797b70"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira44": {
+      "file": "mira44.glb",
+      "origin": [
+        39.518,
+        -239.8985
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -11.002000000000002,
+              -8.16549999999998
+            ],
+            [
+              -10.024000000000001,
+              0.6335000000000264
+            ],
+            [
+              -8.346,
+              12.497500000000002
+            ],
+            [
+              2.868000000000002,
+              10.6875
+            ],
+            [
+              1.1899999999999977,
+              -0.8994999999999891
+            ],
+            [
+              11.002000000000002,
+              -3.132499999999993
+            ],
+            [
+              10.153999999999996,
+              -12.497499999999974
+            ]
+          ],
+          "height": 8.3,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira44",
+        "template": "canopied-balcony",
+        "floorHeight": 4.15,
+        "wingBays": 9,
+        "windowWidth": 0.53,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#d9ca9f",
+          "trim": "#f4edde",
+          "accent": "#82775e",
+          "roof": "#7d8271"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": true,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira46": {
+      "file": "mira46.glb",
+      "origin": [
+        57.509,
+        -276.7595
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -36.213,
+              -10.142499999999984
+            ],
+            [
+              -32.334,
+              12.220500000000015
+            ],
+            [
+              36.212999999999994,
+              0.41149999999998954
+            ],
+            [
+              34.306,
+              -10.575499999999977
+            ],
+            [
+              -22.163000000000004,
+              -0.8444999999999823
+            ],
+            [
+              -24.136000000000003,
+              -12.220500000000015
+            ]
+          ],
+          "height": 8.5,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira46",
+        "template": "brick-portals",
+        "floorHeight": 4.25,
+        "wingBays": 8,
+        "windowWidth": 0.55,
+        "windowShape": "segmental",
+        "colors": {
+          "wall": "#b47b58",
+          "trim": "#eee6d6",
+          "accent": "#855a43",
+          "roof": "#7b7569"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira48": {
+      "file": "mira48.glb",
+      "origin": [
+        35.8305,
+        -300.128
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -17.3465,
+              -6.838000000000022
+            ],
+            [
+              -13.711500000000001,
+              12.836999999999989
+            ],
+            [
+              -4.1355,
+              11.081999999999994
+            ],
+            [
+              -5.830500000000001,
+              1.8940000000000055
+            ],
+            [
+              17.3465,
+              -2.427000000000021
+            ],
+            [
+              15.374499999999998,
+              -12.836999999999989
+            ]
+          ],
+          "height": 8.5,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira48",
+        "template": "brick-canopy",
+        "floorHeight": 4.25,
+        "wingBays": 8,
+        "windowWidth": 0.57,
+        "windowShape": "segmental",
+        "colors": {
+          "wall": "#b08062",
+          "trim": "#efe8db",
+          "accent": "#855d49",
+          "roof": "#75776b"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": true,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira50": {
+      "file": "mira50.glb",
+      "origin": [
+        32.429,
+        -347.826
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -8.956000000000003,
+              -18.041999999999973
+            ],
+            [
+              -7.840000000000003,
+              -10.064999999999998
+            ],
+            [
+              -3.6350000000000016,
+              19.80800000000005
+            ],
+            [
+              8.955999999999996,
+              18.04200000000003
+            ],
+            [
+              3.634999999999998,
+              -19.807999999999993
+            ]
+          ],
+          "height": 17,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira50",
+        "template": "ribbon-modern",
+        "floorHeight": 3.4,
+        "wingBays": 10,
+        "windowWidth": 0.66,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#b8b7a6",
+          "trim": "#d5d6c9",
+          "accent": "#626b63",
+          "roof": "#7b8277"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira52": {
+      "file": "mira52.glb",
+      "origin": [
+        21.6845,
+        -393.19100000000003
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -14.6325,
+              -8.737999999999943
+            ],
+            [
+              -11.5195,
+              11.615000000000009
+            ],
+            [
+              -9.3925,
+              13.18100000000004
+            ],
+            [
+              9.8975,
+              10.726000000000056
+            ],
+            [
+              8.0395,
+              -2.204999999999984
+            ],
+            [
+              2.839500000000001,
+              -1.9389999999999645
+            ],
+            [
+              3.4505000000000017,
+              0.6940000000000168
+            ],
+            [
+              -0.06149999999999878,
+              1.2720000000000482
+            ],
+            [
+              -1.096499999999999,
+              -4.982999999999947
+            ],
+            [
+              14.6325,
+              -7.5709999999999695
+            ],
+            [
+              13.703499999999998,
+              -13.180999999999983
+            ],
+            [
+              1.9675000000000011,
+              -11.258999999999958
+            ]
+          ],
+          "height": 8.1,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira52",
+        "template": "arched-bow-balconies",
+        "floorHeight": 4.05,
+        "wingBays": 9,
+        "windowWidth": 0.54,
+        "windowShape": "arch",
+        "colors": {
+          "wall": "#c8cba2",
+          "trim": "#f3ecdc",
+          "accent": "#a2a68b",
+          "roof": "#969c85"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": true,
+          "turret": true
+        }
+      }
+    },
+    "mira54": {
+      "file": "mira54.glb",
+      "origin": [
+        24.924000000000003,
+        -421.3365
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -21.718000000000004,
+              -11.320499999999981
+            ],
+            [
+              -17.872000000000003,
+              19.407500000000027
+            ],
+            [
+              -1.272000000000002,
+              16.886500000000012
+            ],
+            [
+              10.463999999999995,
+              14.964499999999987
+            ],
+            [
+              21.718,
+              13.331500000000005
+            ],
+            [
+              16.591999999999995,
+              -19.407500000000027
+            ],
+            [
+              -19.763000000000005,
+              -14.253499999999974
+            ]
+          ],
+          "height": 8.2,
+          "holes": [
+            [
+              [
+                -3.1870000000000047,
+                -4.288499999999999
+              ],
+              [
+                11.45,
+                -6.132499999999993
+              ],
+              [
+                12.899999999999995,
+                5.288499999999999
+              ],
+              [
+                -1.7360000000000042,
+                7.132499999999993
+              ]
+            ]
+          ]
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira54",
+        "template": "grand-hotel",
+        "floorHeight": 4.1,
+        "wingBays": 12,
+        "windowWidth": 0.58,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#d8cbaa",
+          "trim": "#f4eddb",
+          "accent": "#a79a7f",
+          "roof": "#838878"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira55": {
+      "file": "mira55.glb",
+      "origin": [
+        -45.79,
+        -411.26750000000004
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -13.96,
+              -13.669499999999971
+            ],
+            [
+              -11.759,
+              -2.416499999999985
+            ],
+            [
+              -1.3440000000000012,
+              -4.337499999999977
+            ],
+            [
+              1.2469999999999999,
+              16.96950000000004
+            ],
+            [
+              11.637,
+              15.514500000000055
+            ],
+            [
+              13.96,
+              15.70350000000002
+            ],
+            [
+              10.741999999999997,
+              -10.469499999999982
+            ],
+            [
+              9.583999999999996,
+              -14.136499999999955
+            ],
+            [
+              6.960000000000001,
+              -16.535499999999956
+            ],
+            [
+              3.6839999999999975,
+              -16.969499999999982
+            ]
+          ],
+          "height": 8.3,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira55",
+        "template": "brick-drum",
+        "floorHeight": 4.15,
+        "wingBays": 9,
+        "windowWidth": 0.58,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#ab7150",
+          "trim": "#eadfc9",
+          "accent": "#79503e",
+          "roof": "#7b7564"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": true
+        }
+      }
+    },
+    "mira31": {
+      "file": "mira31.glb",
+      "origin": [
+        3.5704999999999996,
+        -25.983
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -8.8955,
+              -8.737999999999996
+            ],
+            [
+              -5.9215,
+              10.959000000000001
+            ],
+            [
+              8.8955,
+              8.748999999999999
+            ],
+            [
+              5.928500000000001,
+              -10.959
+            ]
+          ],
+          "height": 8.3,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira31",
+        "template": "stepped-gable",
+        "floorHeight": 4.15,
+        "wingBays": 7,
+        "windowWidth": 0.57,
+        "windowShape": "segmental",
+        "colors": {
+          "wall": "#637b71",
+          "trim": "#c9cec0",
+          "accent": "#495f58",
+          "roof": "#68776e"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira33": {
+      "file": "mira33.glb",
+      "origin": [
+        -12.778499999999998,
+        -41.46725
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -22.2775,
+              -5.34075
+            ],
+            [
+              -20.044500000000003,
+              10.178249999999998
+            ],
+            [
+              7.453499999999997,
+              6.746250000000003
+            ],
+            [
+              22.277499999999996,
+              4.52525
+            ],
+            [
+              19.116,
+              -10.178249999999998
+            ],
+            [
+              2.327499999999997,
+              -8.862749999999998
+            ]
+          ],
+          "height": 8.3,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira33",
+        "template": "five-attics",
+        "floorHeight": 4.15,
+        "wingBays": 5,
+        "windowWidth": 0.54,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#e4e1d2",
+          "trim": "#fff6e5",
+          "accent": "#b9b6a5",
+          "roof": "#7f8b84"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira35": {
+      "file": "mira35.glb",
+      "origin": [
+        -22.72525,
+        -50.307500000000005
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -29.062749999999998,
+              -9.410499999999999
+            ],
+            [
+              -21.907750000000004,
+              18.818500000000004
+            ],
+            [
+              -12.657750000000004,
+              16.630500000000005
+            ],
+            [
+              -14.466750000000001,
+              5.720500000000001
+            ],
+            [
+              -17.18075,
+              6.054500000000004
+            ],
+            [
+              -17.261750000000003,
+              1.7995000000000019
+            ],
+            [
+              -7.179750000000002,
+              -0.03349999999999653
+            ],
+            [
+              -7.734750000000002,
+              -3.0774999999999935
+            ],
+            [
+              7.946249999999999,
+              -5.910499999999999
+            ],
+            [
+              8.85925,
+              -0.8994999999999962
+            ],
+            [
+              11.687249999999999,
+              -1.410499999999999
+            ],
+            [
+              12.274249999999999,
+              -0.022499999999993747
+            ],
+            [
+              29.06275,
+              -1.3379999999999939
+            ],
+            [
+              25.901249999999997,
+              -16.0415
+            ],
+            [
+              23.80625,
+              -17.89649999999999
+            ],
+            [
+              21.23925,
+              -18.8185
+            ]
+          ],
+          "height": 8.2,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira35",
+        "template": "oculus-corners",
+        "floorHeight": 4.1,
+        "wingBays": 11,
+        "windowWidth": 0.55,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#cbaea7",
+          "trim": "#f2e8d7",
+          "accent": "#a38c86",
+          "roof": "#7f7770"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": true,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira37": {
+      "file": "mira37.glb",
+      "origin": [
+        -20.372500000000002,
+        -109.10900000000001
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -22.9375,
+              -18.608999999999995
+            ],
+            [
+              -21.927499999999995,
+              -11.320999999999998
+            ],
+            [
+              -3.133499999999998,
+              -13.919999999999987
+            ],
+            [
+              -0.6404999999999994,
+              4.010000000000005
+            ],
+            [
+              4.347500000000004,
+              3.3100000000000023
+            ],
+            [
+              5.700500000000002,
+              13.031000000000006
+            ],
+            [
+              -18.7575,
+              16.41900000000001
+            ],
+            [
+              -17.1115,
+              28.262000000000015
+            ],
+            [
+              22.937500000000004,
+              22.730000000000004
+            ],
+            [
+              18.2025,
+              -23.596000000000004
+            ],
+            [
+              -0.10149999999999793,
+              -20.76399999999998
+            ],
+            [
+              -1.2674999999999983,
+              -28.262
+            ],
+            [
+              -11.503499999999999,
+              -26.88499999999999
+            ],
+            [
+              -10.590499999999999,
+              -20.307999999999993
+            ]
+          ],
+          "height": 8.4,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira37",
+        "template": "paired-frontages",
+        "floorHeight": 4.2,
+        "wingBays": 5,
+        "windowWidth": 0.57,
+        "windowShape": "segmental",
+        "colors": {
+          "wall": "#c19488",
+          "trim": "#f2eee1",
+          "accent": "#a19b91",
+          "roof": "#7d8581"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": false,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira39": {
+      "file": "mira39.glb",
+      "origin": [
+        -20.535,
+        -154.7185
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -18.365,
+              -19.53649999999999
+            ],
+            [
+              -14.763000000000002,
+              -0.8504999999999825
+            ],
+            [
+              -4.242000000000001,
+              -2.8164999999999907
+            ],
+            [
+              -1.1050000000000004,
+              17.347499999999997
+            ],
+            [
+              0.06099999999999994,
+              24.845500000000015
+            ],
+            [
+              18.365000000000002,
+              22.013499999999993
+            ],
+            [
+              11.349,
+              -23.146500000000003
+            ],
+            [
+              7.942,
+              -24.845499999999987
+            ]
+          ],
+          "height": 10.8,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira39",
+        "template": "three-storey-balconies",
+        "floorHeight": 3.6,
+        "wingBays": 5,
+        "windowWidth": 0.58,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#dfd7b3",
+          "trim": "#f7efdf",
+          "accent": "#424c4b",
+          "roof": "#7c8175"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": false,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira41": {
+      "file": "mira41.glb",
+      "origin": [
+        -32.7875,
+        -206.216
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -23.878499999999995,
+              -0.07800000000000296
+            ],
+            [
+              -21.3765,
+              14.76400000000001
+            ],
+            [
+              21.401500000000002,
+              7.599000000000018
+            ],
+            [
+              23.878500000000003,
+              5.02200000000002
+            ],
+            [
+              20.7905,
+              -14.763999999999982
+            ],
+            [
+              9.682500000000001,
+              -12.841999999999985
+            ],
+            [
+              11.108500000000003,
+              -5.731999999999999
+            ],
+            [
+              3.4314999999999998,
+              -4.3659999999999854
+            ],
+            [
+              4.1895000000000024,
+              -2.8549999999999898
+            ],
+            [
+              -11.189499999999995,
+              -0.28899999999998727
+            ],
+            [
+              -10.3585,
+              4.643000000000001
+            ],
+            [
+              -15.973500000000001,
+              5.5870000000000175
+            ],
+            [
+              -17.122499999999995,
+              -1.2109999999999843
+            ]
+          ],
+          "height": 5.5,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira41",
+        "template": "brick-shop-corner",
+        "floorHeight": 4.4,
+        "wingBays": 4,
+        "windowWidth": 0.69,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#b96c4a",
+          "trim": "#d18e65",
+          "accent": "#854e3b",
+          "roof": "#74675c"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": true,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira43": {
+      "file": "mira43.glb",
+      "origin": [
+        -19.5475,
+        -231.38400000000001
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -7.493500000000001,
+              -10.714999999999975
+            ],
+            [
+              -3.5905000000000022,
+              12.259000000000015
+            ],
+            [
+              7.493499999999999,
+              10.248000000000019
+            ],
+            [
+              3.1744999999999983,
+              -12.258999999999986
+            ]
+          ],
+          "height": 7.4,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira43",
+        "template": "brick-white-frames",
+        "floorHeight": 3.7,
+        "wingBays": 8,
+        "windowWidth": 0.55,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#a36049",
+          "trim": "#f4ede0",
+          "accent": "#714c3e",
+          "roof": "#706b5a"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira45": {
+      "file": "mira45.glb",
+      "origin": [
+        -31.000999999999998,
+        -264.579
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -13.39,
+              -7.526999999999987
+            ],
+            [
+              -12.795000000000002,
+              -3.849999999999966
+            ],
+            [
+              -12.282000000000004,
+              -0.7280000000000086
+            ],
+            [
+              -5.599000000000004,
+              -1.8050000000000068
+            ],
+            [
+              -3.497,
+              11.126000000000005
+            ],
+            [
+              9.558999999999997,
+              9.015000000000015
+            ],
+            [
+              13.389999999999997,
+              5.749000000000024
+            ],
+            [
+              10.953,
+              -11.125999999999976
+            ],
+            [
+              -6.927,
+              -8.57099999999997
+            ]
+          ],
+          "height": 8.3,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira45",
+        "template": "stucco-niches",
+        "floorHeight": 4.15,
+        "wingBays": 12,
+        "windowWidth": 0.62,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#d8d9cd",
+          "trim": "#f6efdd",
+          "accent": "#627365",
+          "roof": "#7a8270"
+        },
+        "details": {
+          "balconies": false,
+          "awnings": true,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": true,
+          "turret": false
+        }
+      }
+    },
+    "mira47": {
+      "file": "mira47.glb",
+      "origin": [
+        -38.8205,
+        -286.77
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -18.7725,
+              -8.843999999999994
+            ],
+            [
+              -18.691499999999998,
+              -8.288000000000011
+            ],
+            [
+              -16.857499999999995,
+              3.5539999999999736
+            ],
+            [
+              -14.999499999999998,
+              3.2659999999999627
+            ],
+            [
+              -1.0304999999999964,
+              1.1329999999999814
+            ],
+            [
+              -0.7374999999999972,
+              3.0219999999999914
+            ],
+            [
+              0.07750000000000057,
+              8.331999999999994
+            ],
+            [
+              0.8925000000000054,
+              13.620000000000005
+            ],
+            [
+              18.772500000000004,
+              11.064999999999998
+            ],
+            [
+              15.888500000000004,
+              -12.176000000000045
+            ],
+            [
+              12.448500000000003,
+              -13.620000000000005
+            ]
+          ],
+          "height": 8.1,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira47",
+        "template": "rose-shop-attics",
+        "floorHeight": 4.05,
+        "wingBays": 8,
+        "windowWidth": 0.56,
+        "windowShape": "segmental",
+        "colors": {
+          "wall": "#d6aaa0",
+          "trim": "#f3edde",
+          "accent": "#65564a",
+          "roof": "#7a7c6c"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": true,
+          "parapet": false,
+          "ornament": true,
+          "rustication": false,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira49": {
+      "file": "mira49.glb",
+      "origin": [
+        -31.2855,
+        -324.4915
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -7.171500000000002,
+              3.6604999999999563
+            ],
+            [
+              -5.900500000000001,
+              12.38149999999996
+            ],
+            [
+              4.188499999999998,
+              10.648499999999956
+            ],
+            [
+              7.171499999999998,
+              6.582499999999982
+            ],
+            [
+              4.743499999999997,
+              -12.381500000000017
+            ],
+            [
+              -6.478500000000004,
+              -10.9375
+            ],
+            [
+              -5.4435,
+              -3.427500000000009
+            ],
+            [
+              -4.7425,
+              3.360500000000002
+            ]
+          ],
+          "height": 8.1,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira49",
+        "template": "rusticated-balcony",
+        "floorHeight": 4.05,
+        "wingBays": 6,
+        "windowWidth": 0.43,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#cecbb4",
+          "trim": "#f4e8d7",
+          "accent": "#77755e",
+          "roof": "#9b9e8b"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": true,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira51": {
+      "file": "mira51.glb",
+      "origin": [
+        -36.313,
+        -349.01
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -9.698,
+              -11.637
+            ],
+            [
+              -6.324999999999996,
+              13.759000000000015
+            ],
+            [
+              9.698000000000004,
+              11.647999999999968
+            ],
+            [
+              6.3160000000000025,
+              -13.759000000000015
+            ]
+          ],
+          "height": 7.2,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira51",
+        "template": "ochre-archway",
+        "floorHeight": 3.6,
+        "wingBays": 12,
+        "windowWidth": 0.58,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#cca654",
+          "trim": "#f1e5ce",
+          "accent": "#8a7d59",
+          "roof": "#686d61"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": true,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": false
+        }
+      }
+    },
+    "mira53": {
+      "file": "mira53.glb",
+      "origin": [
+        -60.215,
+        -378.4335
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -30.242999999999995,
+              -6.533500000000004
+            ],
+            [
+              -28.369,
+              7.108499999999992
+            ],
+            [
+              -14.929999999999993,
+              5.276499999999999
+            ],
+            [
+              -15.834999999999994,
+              -1.3004999999999995
+            ],
+            [
+              10.806000000000004,
+              -4.943500000000029
+            ],
+            [
+              14.180000000000007,
+              17.319500000000005
+            ],
+            [
+              30.243000000000002,
+              15.209499999999991
+            ],
+            [
+              29.354000000000003,
+              6.243499999999983
+            ],
+            [
+              26.062000000000005,
+              -17.319500000000005
+            ],
+            [
+              15.672000000000004,
+              -15.864500000000021
+            ],
+            [
+              -13.447000000000003,
+              -11.909500000000037
+            ],
+            [
+              -13.030999999999992,
+              -8.876500000000021
+            ]
+          ],
+          "height": 9.2,
+          "holes": []
+        }
+      ],
+      "config": {
+        "schemaVersion": 1,
+        "buildingId": "mira53",
+        "template": "cinema-pinnacles",
+        "floorHeight": 4.6,
+        "wingBays": 12,
+        "windowWidth": 0.58,
+        "windowShape": "rect",
+        "colors": {
+          "wall": "#98644a",
+          "trim": "#cbb99b",
+          "accent": "#704939",
+          "roof": "#7b6855"
+        },
+        "details": {
+          "balconies": true,
+          "awnings": false,
+          "parapet": false,
+          "ornament": true,
+          "rustication": true,
+          "shutters": false,
+          "turret": true
+        }
+      }
+    },
+    "annex": {
+      "file": "annex.glb",
+      "origin": [
+        -24.413,
+        1.8564999999999996
+      ],
+      "volumes": [
+        {
+          "poly": [
+            [
+              -12.078,
+              -14.7925
+            ],
+            [
+              -7.864999999999998,
+              12.4255
+            ],
+            [
+              -5.672999999999998,
+              15.436499999999999
+            ],
+            [
+              -2.5680000000000014,
+              17.6135
+            ],
+            [
+              12.078,
+              15.5915
+            ],
+            [
+              9.926,
+              -1.3834999999999997
+            ],
+            [
+              2.926000000000002,
+              -0.1054999999999997
+            ],
+            [
+              1.3039999999999985,
+              -10.5705
+            ],
+            [
+              7.187999999999999,
+              -11.470500000000001
+            ],
+            [
+              6.2429999999999986,
+              -17.6135
+            ]
+          ],
+          "height": 9.6,
+          "holes": []
+        }
+      ],
+      "config": {
+        "floorHeight": 3.2,
+        "wingBays": 6
+      }
+    }
+  }
+}

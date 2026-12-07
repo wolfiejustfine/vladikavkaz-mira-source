@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17323c" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <title>Карта района — Владикавказ</title>
+</head>
+<body>
+  <div class="map-app">
+    <header class="map-header">
+      <a href="./" class="map-brand"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="m4 29 10-17 6 9 6-14 10 22H4Z" stroke="currentColor" stroke-width="2"/></svg><span>ВЛАДИКАВКАЗ<small>ГОРОД ПЕШКОМ</small></span></a>
+      <span class="map-stage">02 <span>/</span> КАРТА РАЙОНА</span>
+      <a class="back-link" href="./">3D-прогулка ↗</a>
+    </header>
+    <aside class="sidebar">
+      <div class="section-label">ОТ КАРТЫ К ГОРОДУ</div>
+      <h1>Место действия<span>.</span></h1>
+      <p class="intro-text">Проспект Мира, площадь Свободы<br />и набережная Терека.</p>
+      <div class="metrics"><div><strong id="building-count">—</strong><span>зданий</span></div><div><strong id="area-value">—</strong><span>км² покрытия</span></div></div>
+      <div class="section-label section-gap">СЛОИ КАРТЫ</div>
+      <fieldset id="layers" disabled>
+        <legend class="sr-only">Видимость слоёв</legend>
+        <label><input type="checkbox" data-layer="buildings" checked /><i class="swatch buildings"></i><span>Здания и их части</span><small id="layer-count-buildings">—</small></label>
+        <label><input type="checkbox" data-layer="roads" checked /><i class="swatch roads"></i><span>Дороги</span><small id="layer-count-roads">—</small></label>
+        <label><input type="checkbox" data-layer="paths" checked /><i class="swatch paths"></i><span>Пешие зоны и дорожки</span><small id="layer-count-paths">—</small></label>
+        <label><input type="checkbox" data-layer="water" checked /><i class="swatch water"></i><span>Река и водоёмы</span><small id="layer-count-water">—</small></label>
+        <label><input type="checkbox" data-layer="parks" checked /><i class="swatch parks"></i><span>Парки и зелёные зоны</span><small id="layer-count-parks">—</small></label>
+        <label><input type="checkbox" data-layer="rails" checked /><i class="swatch rails"></i><span>Трамвайные пути</span><small id="layer-count-rails">—</small></label>
+        <label><input type="checkbox" data-layer="trees" checked /><i class="swatch trees"></i><span>Отмеченные деревья</span><small id="layer-count-trees">—</small></label>
+      </fieldset>
+      <div class="gap-panel"><label><input id="show-gaps" type="checkbox" disabled /><span>Показать происхождение высот</span></label><p>Для зданий без высоты в OSM используются предварительные значения.</p><div id="height-legend" hidden><span><i class="height-tag"></i>Высота OSM <b id="height-direct">—</b></span><span><i class="height-levels"></i>По этажности <b id="height-levels">—</b></span><span><i class="height-estimate"></i>Оценка по типу <b id="height-estimate">—</b></span></div></div>
+      <div class="section-label section-gap">ГОРОДСКИЕ ОРИЕНТИРЫ</div>
+      <div id="anchors" class="anchors"></div>
+      <div class="downloads"><a href="./data/district.geojson" download>GeoJSON ↓</a><a href="./data/district-report.json" target="_blank" rel="noopener">Отчёт ↗</a></div>
+      <p id="snapshot-time" class="snapshot-time">Готовим сведения о снимке…</p>
+    </aside>
+    <main class="map-main">
+      <canvas id="map-canvas" aria-label="Карта геоданных центра Владикавказа. Перемещение мышью; масштаб колёсиком или кнопками." tabindex="0"></canvas>
+      <div class="map-caption"><span>ИСТОРИЧЕСКИЙ ЦЕНТР</span><strong>Карта прогулки</strong><small>Контуры OpenStreetMap · север сверху</small></div>
+      <div class="map-controls" aria-label="Масштаб карты"><button id="zoom-in" aria-label="Приблизить карту" disabled>+</button><button id="zoom-out" aria-label="Отдалить карту" disabled>−</button><button id="fit-map" aria-label="Показать весь район" disabled>⌖</button></div>
+      <div class="north" aria-hidden="true"><span>↑</span>С</div>
+      <section id="feature-detail" class="feature-detail" aria-label="Выбранный объект" hidden></section>
+      <div id="map-status" class="map-status" role="status" aria-live="polite"><strong>Загружаем карту</strong><p>Читаем подготовленный снимок района.</p><button id="retry-map" hidden>Повторить загрузку</button></div>
+      <div class="map-footer"><span id="scale-label">—</span><span class="map-help">Тяни карту · крути колёсико · нажимай на здания</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></div>
+      <div class="map-note">ЭТАП 02 <span>·</span> ГЕОДАННЫЕ И ПОКРЫТИЕ</div>
+    </main>
+  </div>
+  <script type="module" src="/src/map.ts"></script>
+</body>
+</html>

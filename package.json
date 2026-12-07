@@ -1,0 +1,58 @@
+{
+  "name": "vladikavkaz-play",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "predev": "npm run models:prepare",
+    "models:prepare": "node --experimental-strip-types scripts/prepare-models.mjs",
+    "models:export": "node --experimental-strip-types scripts/export-models.mjs",
+    "check": "tsc --noEmit",
+    "cozy:runtime": "node scripts/build-cozy-runtime.mjs",
+    "prebuild": "npm run cozy:runtime",
+    "build": "npm run models:prepare && tsc --noEmit && node scripts/validate-scene.mjs && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4189 --strictPort",
+    "osm:fetch": "python scripts/fetch-osm.py",
+    "osm:build": "node scripts/build-district.mjs",
+    "osm:validate": "node scripts/validate-district.mjs",
+    "scene:build": "node --experimental-strip-types scripts/build-scene.mjs && node scripts/build-navigation.mjs && node --experimental-strip-types scripts/build-activity.mts",
+    "scene:validate": "node scripts/validate-scene.mjs",
+    "nav:build": "node scripts/build-navigation.mjs && node --experimental-strip-types scripts/build-activity.mts",
+    "activity:build": "node --experimental-strip-types scripts/build-activity.mts",
+    "overview:build": "node scripts/prepare-cesium.mjs && node scripts/build-overview.mjs",
+    "test:overview": "node --experimental-strip-types scripts/check-overview.mts",
+    "test:audio-settings": "node --experimental-strip-types scripts/check-audio-settings.mts",
+    "test:lighting": "node --experimental-strip-types scripts/check-lighting.mts",
+    "test:tour": "node --experimental-strip-types scripts/check-tour.mts",
+    "test:activity": "node --experimental-strip-types scripts/check-activity.mts",
+    "test:walk": "node --experimental-strip-types scripts/check-walk.mts",
+    "test:story": "node --experimental-strip-types --test tests/story.test.mjs",
+    "test:tram-stops": "node --experimental-strip-types --test tests/tram-stops-3d.test.mjs tests/tram-player-collision.test.mjs",
+    "test:touch3d": "node --experimental-strip-types --test tests/touch-3d.test.mjs",
+    "test:npc3d": "node --experimental-strip-types --test tests/npc-3d.test.mjs",
+    "test:history": "node --experimental-strip-types --test tests/historical-places.test.mjs tests/mira-facades.test.mjs",
+    "test:imports": "node --experimental-strip-types --test tests/imports.test.mjs",
+    "test:2d": "node --test tests/isometric2d.test.mjs tests/elevation.test.mjs",
+    "test:cozy3d": "node --test tests/cozy-realtime.test.mjs",
+    "test": "npm run test:story && npm run test:tram-stops && npm run test:touch3d && npm run test:npc3d && npm run test:history && npm run test:imports && npm run test:2d && npm run test:cozy3d",
+    "pages:export": "npm run build && node scripts/export-pages-3d.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "cesium": "1.147.0",
+    "three": "0.187.0"
+  },
+  "overrides": {
+    "@xmldom/xmldom": "0.8.15"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "osmtogeojson": "3.0.0-beta.5",
+    "playwright": "1.65.0",
+    "polygon-clipping": "0.15.7",
+    "proj4": "2.22.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.7"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "asset": "mira46",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    409.9999,
+    292.2939
+  ],
+  "view": -1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    736,
+    491
+  ],
+  "file": "cozy-mira46-sw.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira46",
+    "template": "brick-portals",
+    "floorHeight": 4.25,
+    "wingBays": 8,
+    "windowWidth": 0.55,
+    "windowShape": "segmental",
+    "colors": {
+      "wall": "#b47b58",
+      "trim": "#eee6d6",
+      "accent": "#855a43",
+      "roof": "#7b7569"
+    },
+    "details": {
+      "balconies": false,
+      "awnings": false,
+      "parapet": false,
+      "ornament": true,
+      "rustication": true,
+      "shutters": false,
+      "turret": false
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -36.213,
+          -10.142499999999984
+        ],
+        [
+          -32.334,
+          12.220500000000015
+        ],
+        [
+          36.212999999999994,
+          0.41149999999998954
+        ],
+        [
+          34.306,
+          -10.575499999999977
+        ],
+        [
+          -22.163000000000004,
+          -0.8444999999999823
+        ],
+        [
+          -24.136000000000003,
+          -12.220500000000015
+        ]
+      ],
+      "height": 8.5,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    57.509,
+    -276.7595
+  ],
+  "sha256": "8bc5996027e1646d58e592b21a7b4b90c0708dbc9122f3f1146466b3963e0f6b"
+}

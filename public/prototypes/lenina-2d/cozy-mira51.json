@@ -1,0 +1,69 @@
+{
+  "asset": "mira51",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    182.0002,
+    186.2939
+  ],
+  "view": 1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    364,
+    284
+  ],
+  "file": "cozy-mira51.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira51",
+    "template": "ochre-archway",
+    "floorHeight": 3.6,
+    "wingBays": 12,
+    "windowWidth": 0.58,
+    "windowShape": "rect",
+    "colors": {
+      "wall": "#cca654",
+      "trim": "#f1e5ce",
+      "accent": "#8a7d59",
+      "roof": "#686d61"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": true,
+      "parapet": false,
+      "ornament": true,
+      "rustication": true,
+      "shutters": false,
+      "turret": false
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -9.698,
+          -11.637
+        ],
+        [
+          -6.324999999999996,
+          13.759000000000015
+        ],
+        [
+          9.698000000000004,
+          11.647999999999968
+        ],
+        [
+          6.3160000000000025,
+          -13.759000000000015
+        ]
+      ],
+      "height": 7.2,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    -36.313,
+    -349.01
+  ],
+  "sha256": "01702f474a522133b3b992451d0ca9db44806fde5958cf2913ad4087b34cc834"
+}

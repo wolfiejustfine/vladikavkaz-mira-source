@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "approvalStatus": "awaiting-user-stage-07-review",
+  "tram": { "source": "way/120275226", "zRange": [-1040,-205], "speed": 3.4, "acceleration": 1.6, "dwellSeconds": 7, "initialFraction": 0.43, "halfWidth": 1.24, "halfLength": 5.7 },
+  "pedestrianGroups": [
+    { "id": "square", "kind": "plaza", "source": "way/179293468", "inset": 18, "count": 4 },
+    { "id": "mira", "kind": "path", "source": "way/118943552", "zRange": [-770,-255], "count": 6 },
+    { "id": "park", "kind": "path", "source": "way/181080911", "count": 4 },
+    { "id": "river", "kind": "tour-leg", "source": "mosque", "xMax": -295, "count": 4 }
+  ],
+  "artDirection": "Original low-poly city actors in the approved daylight palette. Rounded anonymous pedestrians with jackets and trousers; a stylized burgundy and ivory twin-cab tram with dark glazing and a pantograph. No claim to a specific real vehicle series.",
+  "palette": { "tramPaint": "#91494b", "tramIvory": "#e0d6bc", "glass": "#304c58", "metal": "#3f494a", "jackets": ["#647c7c","#8a5555","#8d795c","#547264","#6e6b82","#6c8298"] },
+  "budgets": { "maxPedestrians": 18, "maxTrams": 1, "maxTramTriangles": 6500, "maxActorDrawCalls": 12, "targetDesktopFrameMilliseconds": 16.67 },
+  "behaviour": { "pedestrianClearance": 1.2, "visiblePedestrianRadius": 145, "visibleTramRadius": 280 },
+  "provenance": "Original procedural models. Paths constrained by the local OSM snapshot and validated against the prototype collider. Crowd placement and tram shuttle timing are artistic simulation, not live traffic or a real timetable.",
+  "references": ["https://commons.wikimedia.org/wiki/Category:Trams_in_Vladikavkaz", "https://iryston.tv/transportnyj-park-vladikavkaza-popolnilsya-novymi-tramvayami/", "https://rapier.rs/docs/user_guides/javascript/rigid_bodies/", "https://threejs.org/docs/pages/InstancedMesh.html"]
+}

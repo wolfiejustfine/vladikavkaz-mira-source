@@ -1,0 +1,22 @@
+{
+  "tram-0": {
+    "file": "tram-0.glb",
+    "source": "render-cozy-tram.py"
+  },
+  "tram-1": {
+    "file": "tram-1.glb",
+    "source": "render-cozy-tram.py"
+  },
+  "tram-2": {
+    "file": "tram-2.glb",
+    "source": "render-cozy-tram.py"
+  },
+  "tram-3": {
+    "file": "tram-3.glb",
+    "source": "render-cozy-tram.py"
+  },
+  "tram-4": {
+    "file": "tram-4.glb",
+    "source": "render-cozy-tram.py"
+  }
+}

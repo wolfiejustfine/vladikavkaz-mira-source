@@ -1,0 +1,10 @@
+{
+  "monument": {
+    "file": "monument.glb",
+    "source": "render-cozy-square.py"
+  },
+  "fountain": {
+    "file": "fountain.glb",
+    "source": "render-cozy-square.py"
+  }
+}

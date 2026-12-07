@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "models": [{
+    "id": "alexandrovsky",
+    "title": "Гранд-отель «Александровский»",
+    "file": "alexandrovsky.glb",
+    "position": [-108, 0, -672],
+    "yaw": 0,
+    "replaceFeatures": ["way/165504111"],
+    "view": { "label": "«Александровский»", "position": [-116, 0.9, -646], "yaw": -0.18, "pitch": 0.24 }
+  }]
+}

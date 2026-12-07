@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vite/
+artifacts/
+*.local
+public/vendor/cesium/
+__pycache__/
+*.blend[1-9]
+
+# Local hosting state and accidental nested Vite copies
+.openai/
+public/prototypes/lenina-2d/cozy-3d/
+public/prototypes/lenina-2d/data/
+public/prototypes/lenina-2d/models/
+public/prototypes/lenina-2d/prototypes/
+.env
+.env.*

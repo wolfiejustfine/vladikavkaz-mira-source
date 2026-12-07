@@ -1,0 +1,15 @@
+{
+  "stage": 11,
+  "approvalStatus": "stage-10-approved-awaiting-stage-11-review",
+  "coverage": {"scope":"prepared-district","label":"Мира · площадь Свободы · Терек","miraOsmIds":["way/118943552","way/35078473","way/75375032","way/1418325304"],"squareOsmId":"way/179293468","riverOsmId":"way/122351559"},
+  "defaultMode":"sunset",
+  "budgets":{"streetLights":3,"tramSpots":1,"balancedBloomScale":0.5,"maxAddedTriangles":1500,"lightmapSize":2048},
+  "streetLighting":{"hysteresisMeters":5,"selectionDistance":64,"fadeSeconds":0.3,"poolRadius":[5,4.5]},
+  "presets":{
+    "day":{"label":"День","zenith":"#3d86bc","middle":"#77b6d4","horizon":"#d1e1de","cloudLight":"#fff4df","cloudShade":"#8fa9bd","fog":"#bfced0","sun":"#fff0ce","ambientSky":"#bfd9ed","ambientGround":"#908779","sunDirection":[-0.55,0.73,-0.4],"sunPower":3.1,"ambientPower":1.15,"exposure":1.02,"night":0,"fogNear":190,"fogFar":410},
+    "sunset":{"label":"Закат","zenith":"#3c396f","middle":"#c67eaa","horizon":"#f5bf88","cloudLight":"#ffb493","cloudShade":"#785b8e","fog":"#bda1ad","sun":"#ffad69","ambientSky":"#969ec9","ambientGround":"#8b6a65","sunDirection":[-0.55,0.16,-0.82],"sunPower":2.7,"ambientPower":0.7,"exposure":1.08,"night":0.55,"fogNear":170,"fogFar":390},
+    "night":{"label":"Ночь","zenith":"#071027","middle":"#152442","horizon":"#26324e","cloudLight":"#3a496b","cloudShade":"#101c37","fog":"#222d45","sun":"#a9c1f3","ambientSky":"#8199ca","ambientGround":"#444356","sunDirection":[0.35,0.6,-0.72],"sunPower":0.28,"ambientPower":0.23,"exposure":1.05,"night":1,"fogNear":145,"fogFar":340}
+  },
+  "provenance":"Original procedural shaders, window masks and light-pool texture. No image/video frames or Google tiles are used as game assets. Palette guided by the user's approved low-poly city reference.",
+  "reference":"https://x.com/franciscoparata/status/2103157605308694625"
+}

@@ -1,0 +1,101 @@
+{
+  "asset": "mira52",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    216.0002,
+    195.2939
+  ],
+  "view": 1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    456,
+    290
+  ],
+  "file": "cozy-mira52.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira52",
+    "template": "arched-bow-balconies",
+    "floorHeight": 4.05,
+    "wingBays": 9,
+    "windowWidth": 0.54,
+    "windowShape": "arch",
+    "colors": {
+      "wall": "#c8cba2",
+      "trim": "#f3ecdc",
+      "accent": "#a2a68b",
+      "roof": "#969c85"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": false,
+      "parapet": false,
+      "ornament": true,
+      "rustication": true,
+      "shutters": true,
+      "turret": true
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -14.6325,
+          -8.737999999999943
+        ],
+        [
+          -11.5195,
+          11.615000000000009
+        ],
+        [
+          -9.3925,
+          13.18100000000004
+        ],
+        [
+          9.8975,
+          10.726000000000056
+        ],
+        [
+          8.0395,
+          -2.204999999999984
+        ],
+        [
+          2.839500000000001,
+          -1.9389999999999645
+        ],
+        [
+          3.4505000000000017,
+          0.6940000000000168
+        ],
+        [
+          -0.06149999999999878,
+          1.2720000000000482
+        ],
+        [
+          -1.096499999999999,
+          -4.982999999999947
+        ],
+        [
+          14.6325,
+          -7.5709999999999695
+        ],
+        [
+          13.703499999999998,
+          -13.180999999999983
+        ],
+        [
+          1.9675000000000011,
+          -11.258999999999958
+        ]
+      ],
+      "height": 8.1,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    21.6845,
+    -393.19100000000003
+  ],
+  "sha256": "bed43613b82e123dc6871eb9a2020022a18a3a12a93d8311a5ecc5c572ed5b9a"
+}

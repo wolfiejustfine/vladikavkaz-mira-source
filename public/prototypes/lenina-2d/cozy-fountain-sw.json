@@ -1,0 +1,16 @@
+{
+  "asset": "fountain",
+  "pixelsPerMeter": 32,
+  "anchor": [
+    134.9995,
+    160.1386
+  ],
+  "view": -1,
+  "source": "scripts/blender/render-cozy-square.py",
+  "size": [
+    270,
+    230
+  ],
+  "file": "cozy-fountain-sw.webp",
+  "sha256": "4a740b4f97c72592addfe4ae4b6f819b6db3b7d8241df6810d314142f048e972"
+}

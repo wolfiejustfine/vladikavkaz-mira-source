@@ -1,0 +1,100 @@
+{
+  "asset": "mira54",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    308.9999,
+    250.2939
+  ],
+  "view": -1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    621,
+    418
+  ],
+  "file": "cozy-mira54-sw.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira54",
+    "template": "grand-hotel",
+    "floorHeight": 4.1,
+    "wingBays": 12,
+    "windowWidth": 0.58,
+    "windowShape": "rect",
+    "colors": {
+      "wall": "#d8cbaa",
+      "trim": "#f4eddb",
+      "accent": "#a79a7f",
+      "roof": "#838878"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": false,
+      "parapet": false,
+      "ornament": true,
+      "rustication": true,
+      "shutters": false,
+      "turret": false
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -21.718000000000004,
+          -11.320499999999981
+        ],
+        [
+          -17.872000000000003,
+          19.407500000000027
+        ],
+        [
+          -1.272000000000002,
+          16.886500000000012
+        ],
+        [
+          10.463999999999995,
+          14.964499999999987
+        ],
+        [
+          21.718,
+          13.331500000000005
+        ],
+        [
+          16.591999999999995,
+          -19.407500000000027
+        ],
+        [
+          -19.763000000000005,
+          -14.253499999999974
+        ]
+      ],
+      "height": 8.2,
+      "holes": [
+        [
+          [
+            -3.1870000000000047,
+            -4.288499999999999
+          ],
+          [
+            11.45,
+            -6.132499999999993
+          ],
+          [
+            12.899999999999995,
+            5.288499999999999
+          ],
+          [
+            -1.7360000000000042,
+            7.132499999999993
+          ]
+        ]
+      ]
+    }
+  ],
+  "geometryOrigin": [
+    24.924000000000003,
+    -421.3365
+  ],
+  "sha256": "d2ea34a2438dcd1ff82d45b349100e047ae6e4dab5df59d72e600ce9b26b2d45"
+}

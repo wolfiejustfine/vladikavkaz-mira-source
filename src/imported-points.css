@@ -1,0 +1,10 @@
+.imported-dialog .import-address{color:#e8c78c;font:12px/1.6 Arial,sans-serif;margin:-10px 0 22px}
+.imported-dialog .story-dialog-body{white-space:pre-line}.imported-dialog .story-dialog-actions{margin-top:24px}
+#import-interact{bottom:130px;max-width:calc(100vw - 40px)}#import-interact small{display:block;font:9px Arial,sans-serif;color:#b8c9bc;margin-top:5px}
+body[data-state=asset] .topbar,body[data-state=asset] .bottombar{opacity:.4}
+
+.historical-reference{color:#d6c5a0;font:12px/1.5 Arial,sans-serif;margin:12px 0 16px}.historical-reference[hidden]{display:none}
+
+.import-details{margin:0 0 18px;border-top:1px solid #c8d1bd40;border-bottom:1px solid #c8d1bd40}.import-details[hidden]{display:none}.import-details summary{padding:14px 0;color:#efd49d;cursor:pointer;font:600 13px/1.5 Arial,sans-serif;min-height:44px}.import-details summary:focus-visible{outline:2px solid #efd49d;outline-offset:4px}.import-details p{font:14px/1.8 Arial,sans-serif;color:#dce4d9;margin:0 0 16px}@media(max-width:760px){.import-details p{font-size:13px}}
+
+.import-reference-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 8px}.import-reference-links[hidden]{display:none}

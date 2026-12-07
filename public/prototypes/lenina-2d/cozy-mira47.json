@@ -1,0 +1,97 @@
+{
+  "asset": "mira47",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    185.0002,
+    213.2939
+  ],
+  "view": 1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    437,
+    348
+  ],
+  "file": "cozy-mira47.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira47",
+    "template": "rose-shop-attics",
+    "floorHeight": 4.05,
+    "wingBays": 8,
+    "windowWidth": 0.56,
+    "windowShape": "segmental",
+    "colors": {
+      "wall": "#d6aaa0",
+      "trim": "#f3edde",
+      "accent": "#65564a",
+      "roof": "#7a7c6c"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": true,
+      "parapet": false,
+      "ornament": true,
+      "rustication": false,
+      "shutters": false,
+      "turret": false
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -18.7725,
+          -8.843999999999994
+        ],
+        [
+          -18.691499999999998,
+          -8.288000000000011
+        ],
+        [
+          -16.857499999999995,
+          3.5539999999999736
+        ],
+        [
+          -14.999499999999998,
+          3.2659999999999627
+        ],
+        [
+          -1.0304999999999964,
+          1.1329999999999814
+        ],
+        [
+          -0.7374999999999972,
+          3.0219999999999914
+        ],
+        [
+          0.07750000000000057,
+          8.331999999999994
+        ],
+        [
+          0.8925000000000054,
+          13.620000000000005
+        ],
+        [
+          18.772500000000004,
+          11.064999999999998
+        ],
+        [
+          15.888500000000004,
+          -12.176000000000045
+        ],
+        [
+          12.448500000000003,
+          -13.620000000000005
+        ]
+      ],
+      "height": 8.1,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    -38.8205,
+    -286.77
+  ],
+  "sha256": "5ad81e72aaddd574dc19b1590119529a5485a1865d9502037a32f93c5e4d1b3f"
+}

@@ -1,0 +1,93 @@
+{
+  "asset": "mira55",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    247.9999,
+    220.2939
+  ],
+  "view": -1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    512,
+    293
+  ],
+  "file": "cozy-mira55-sw.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira55",
+    "template": "brick-drum",
+    "floorHeight": 4.15,
+    "wingBays": 9,
+    "windowWidth": 0.58,
+    "windowShape": "rect",
+    "colors": {
+      "wall": "#ab7150",
+      "trim": "#eadfc9",
+      "accent": "#79503e",
+      "roof": "#7b7564"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": false,
+      "parapet": false,
+      "ornament": true,
+      "rustication": true,
+      "shutters": false,
+      "turret": true
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -13.96,
+          -13.669499999999971
+        ],
+        [
+          -11.759,
+          -2.416499999999985
+        ],
+        [
+          -1.3440000000000012,
+          -4.337499999999977
+        ],
+        [
+          1.2469999999999999,
+          16.96950000000004
+        ],
+        [
+          11.637,
+          15.514500000000055
+        ],
+        [
+          13.96,
+          15.70350000000002
+        ],
+        [
+          10.741999999999997,
+          -10.469499999999982
+        ],
+        [
+          9.583999999999996,
+          -14.136499999999955
+        ],
+        [
+          6.960000000000001,
+          -16.535499999999956
+        ],
+        [
+          3.6839999999999975,
+          -16.969499999999982
+        ]
+      ],
+      "height": 8.3,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    -45.79,
+    -411.26750000000004
+  ],
+  "sha256": "9f30ffe290213fa365184ed0d21650a13b67f7cd0fc190f5b80fcb20718f166a"
+}

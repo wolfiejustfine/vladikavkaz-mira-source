@@ -1,0 +1,109 @@
+{
+  "asset": "mira37",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    367.9999,
+    277.2939
+  ],
+  "view": -1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    772,
+    479
+  ],
+  "file": "cozy-mira37-sw.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira37",
+    "template": "paired-frontages",
+    "floorHeight": 4.2,
+    "wingBays": 5,
+    "windowWidth": 0.57,
+    "windowShape": "segmental",
+    "colors": {
+      "wall": "#c19488",
+      "trim": "#f2eee1",
+      "accent": "#a19b91",
+      "roof": "#7d8581"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": false,
+      "parapet": false,
+      "ornament": true,
+      "rustication": false,
+      "shutters": true,
+      "turret": false
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -22.9375,
+          -18.608999999999995
+        ],
+        [
+          -21.927499999999995,
+          -11.320999999999998
+        ],
+        [
+          -3.133499999999998,
+          -13.919999999999987
+        ],
+        [
+          -0.6404999999999994,
+          4.010000000000005
+        ],
+        [
+          4.347500000000004,
+          3.3100000000000023
+        ],
+        [
+          5.700500000000002,
+          13.031000000000006
+        ],
+        [
+          -18.7575,
+          16.41900000000001
+        ],
+        [
+          -17.1115,
+          28.262000000000015
+        ],
+        [
+          22.937500000000004,
+          22.730000000000004
+        ],
+        [
+          18.2025,
+          -23.596000000000004
+        ],
+        [
+          -0.10149999999999793,
+          -20.76399999999998
+        ],
+        [
+          -1.2674999999999983,
+          -28.262
+        ],
+        [
+          -11.503499999999999,
+          -26.88499999999999
+        ],
+        [
+          -10.590499999999999,
+          -20.307999999999993
+        ]
+      ],
+      "height": 8.4,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    -20.372500000000002,
+    -109.10900000000001
+  ],
+  "sha256": "81cd1835ec3f6b10570715a7c878b3abd55b0a3b1698b326c1b25c735b985779"
+}

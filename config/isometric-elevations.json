@@ -1,0 +1,13 @@
+{
+  "buildings": {
+    "way/943008811": {
+      "storeys": 2,
+      "cornice": 8,
+      "storeysStatus": "document-checked",
+      "heightStatus": "estimated",
+      "reviewed": "2026-11-15",
+      "note": "Мира, 20: в описании обследования основной корпус лит. А, а — двухэтажный с подвалом. Подвал не образует третий надземный ряд окон. Высота 8 м — игровая оценка, не обмер из документа; отдельные дворовые объёмы не обследованы в этой модели.",
+      "sourceUrl": "https://okn.alania.gov.ru/sites/okn/files/media/drafts/files/2024-09/%D0%90%D0%BA%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82%D0%B8%D0%B7%D1%8B_compressed%20%281%29.pdf"
+    }
+  }
+}

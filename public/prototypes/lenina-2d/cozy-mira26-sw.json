@@ -1,0 +1,99 @@
+{
+  "asset": "mira26",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    186.9999,
+    180.2939
+  ],
+  "view": -1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    375,
+    263
+  ],
+  "file": "cozy-mira26-sw.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira26",
+    "template": "arcade-wing",
+    "floorHeight": 4.1,
+    "wingBays": 5,
+    "windowWidth": 0.61,
+    "windowShape": "arch",
+    "colors": {
+      "wall": "#eee7d8",
+      "trim": "#fff4df",
+      "accent": "#ccaa9b",
+      "roof": "#887a6d"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": true,
+      "parapet": true,
+      "ornament": true,
+      "rustication": false,
+      "shutters": false,
+      "turret": false
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -9.401000000000003,
+          -11.331499999999998
+        ],
+        [
+          -7.2879799999999975,
+          -0.6167599999999993
+        ],
+        [
+          5.927821153662023,
+          -3.2230063628339085
+        ],
+        [
+          5.545999999999992,
+          -5.909499999999998
+        ],
+        [
+          3.9980000000000047,
+          -13.586499999999997
+        ]
+      ],
+      "height": 9.2,
+      "holes": []
+    },
+    {
+      "poly": [
+        [
+          -7.2879799999999975,
+          -0.6167599999999993
+        ],
+        [
+          -4.486999999999995,
+          13.586500000000001
+        ],
+        [
+          9.400999999999996,
+          11.376500000000004
+        ],
+        [
+          6.295999999999992,
+          -0.6324999999999967
+        ],
+        [
+          5.927821153662023,
+          -3.2230063628339085
+        ]
+      ],
+      "height": 8.2,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    70.408,
+    16.871499999999997
+  ],
+  "sha256": "ac7dfa10a4200793e833a704c5086bbdc60d2d5aa0cffaf02ad10c0f26206beb"
+}

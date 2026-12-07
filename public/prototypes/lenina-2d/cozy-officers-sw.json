@@ -1,0 +1,91 @@
+{
+  "asset": "officers",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    446.9999,
+    360.2939
+  ],
+  "view": -1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    788,
+    587
+  ],
+  "file": "cozy-officers-sw.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "floorHeight": 4,
+    "wingBays": 8,
+    "windowWidth": 0.56,
+    "windowShape": "rect",
+    "colors": {
+      "wall": "#c8b69b",
+      "trim": "#e6ddc9",
+      "accent": "#a9967e",
+      "roof": "#7d7c6d"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": false,
+      "parapet": true,
+      "ornament": true,
+      "rustication": true,
+      "shutters": false,
+      "turret": false
+    },
+    "buildingId": "officers",
+    "template": "officers-assembly"
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          21.261999999999993,
+          6.918560000000014
+        ],
+        [
+          35.550999999999995,
+          2.722500000000011
+        ],
+        [
+          29.853999999999992,
+          -21.79549999999999
+        ],
+        [
+          14.950465560372706,
+          -20.24419256991081
+        ]
+      ],
+      "height": 12,
+      "holes": []
+    },
+    {
+      "poly": [
+        [
+          -35.551,
+          -14.987499999999983
+        ],
+        [
+          -29.399,
+          21.795500000000004
+        ],
+        [
+          21.261999999999993,
+          6.918560000000014
+        ],
+        [
+          14.950465560372706,
+          -20.24419256991081
+        ]
+      ],
+      "height": 10,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    -62.614999999999995,
+    115.29849999999999
+  ],
+  "sha256": "96cc946dd0b23ce5026ec1092389dd1d2ab3d51df9a7c58c857a6bf52405caa4"
+}

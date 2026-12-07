@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "bbox": [
+    44.672,
+    43.023,
+    44.689,
+    43.038
+  ],
+  "retrievalStartedAt": "2026-11-09T19:30:50.007481+00:00",
+  "retrievedAt": "2026-11-09T19:31:07.966541+00:00",
+  "sha256": "68b6a342d3137c84e37b99d0e1d95f17c2af1266cce52bec90e927ed49a2ce77",
+  "bytes": 7161377,
+  "requests": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=44.672,43.023,44.689,43.038",
+      "file": "downloads/map.json"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2557348/full.json",
+      "file": "downloads/relation-2557348.json"
+    }
+  ],
+  "counts": {
+    "node": 14919,
+    "way": 2697,
+    "relation": 182
+  },
+  "unresolvedSurfaceRelations": [],
+  "copyright": "© OpenStreetMap contributors",
+  "attributionUrl": "https://www.openstreetmap.org/copyright",
+  "license": "ODbL-1.0",
+  "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "note": "Read-only bbox extract plus completed surface relations, retrieved over a time interval, not a transactional historical snapshot."
+}

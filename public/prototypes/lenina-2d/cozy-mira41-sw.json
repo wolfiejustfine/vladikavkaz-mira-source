@@ -1,0 +1,105 @@
+{
+  "asset": "mira41",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    213.9999,
+    219.2939
+  ],
+  "view": -1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    483,
+    382
+  ],
+  "file": "cozy-mira41-sw.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira41",
+    "template": "brick-shop-corner",
+    "floorHeight": 4.4,
+    "wingBays": 4,
+    "windowWidth": 0.69,
+    "windowShape": "rect",
+    "colors": {
+      "wall": "#b96c4a",
+      "trim": "#d18e65",
+      "accent": "#854e3b",
+      "roof": "#74675c"
+    },
+    "details": {
+      "balconies": false,
+      "awnings": true,
+      "parapet": false,
+      "ornament": true,
+      "rustication": true,
+      "shutters": true,
+      "turret": false
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -23.878499999999995,
+          -0.07800000000000296
+        ],
+        [
+          -21.3765,
+          14.76400000000001
+        ],
+        [
+          21.401500000000002,
+          7.599000000000018
+        ],
+        [
+          23.878500000000003,
+          5.02200000000002
+        ],
+        [
+          20.7905,
+          -14.763999999999982
+        ],
+        [
+          9.682500000000001,
+          -12.841999999999985
+        ],
+        [
+          11.108500000000003,
+          -5.731999999999999
+        ],
+        [
+          3.4314999999999998,
+          -4.3659999999999854
+        ],
+        [
+          4.1895000000000024,
+          -2.8549999999999898
+        ],
+        [
+          -11.189499999999995,
+          -0.28899999999998727
+        ],
+        [
+          -10.3585,
+          4.643000000000001
+        ],
+        [
+          -15.973500000000001,
+          5.5870000000000175
+        ],
+        [
+          -17.122499999999995,
+          -1.2109999999999843
+        ]
+      ],
+      "height": 5.5,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    -32.7875,
+    -206.216
+  ],
+  "sha256": "f546a84733e8274751d430645ba3cdb8faf44a92519d65ef8379348040cab7bc"
+}

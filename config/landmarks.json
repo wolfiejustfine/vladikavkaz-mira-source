@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "approvalStatus": "approved-by-user-stage-04",
+  "technicalFrame": { "engine": "Three.js 0.187.0 / WebGL2", "units": "metres", "camera": "first-person, 68 degree vertical FOV", "target": "desktop browser, 1440x900 review", "modelBudgetBytes": 22000000, "sceneTriangleBudget": 210000, "texturePolicy": "shared procedural CanvasTexture, no photographic textures", "collision": "OSM footprint proxies, decorative relief excluded; portal posts use cylinders" },
+  "palette": { "brick": "#b47757", "ochre": "#d1aa65", "ivory": "#f1dfb9", "museumGreen": "#47664a", "copper": "#739f9a", "governmentStone": "#91958d" },
+  "artDirection": "Stylized low-poly architecture in metre scale, warm plaster and brick, modelled silhouettes and facade relief. Photo interpretation, not a measured restoration.",
+  "visualTarget": "Imperial: ochre brick, ivory relief, two balconies and raised central attic; selected to match the existing soft daylight district.",
+  "license": "Original procedural model code and textures; OSM footprints under ODbL-1.0. Reference photographs are for study only and are not included in runtime assets.",
+  "landmarks": [
+    {
+      "id": "government", "label": "Дом правительства", "osmId": "relation/3971842", "style": "government", "bodyHeight": 21.6,
+      "heightMethod": "photo-estimate", "front": [[79.144,-6.411],[74.564,46.637]],
+      "viewTarget": [79,21], "viewFrom": [13,16], "pitch": 0.12,
+      "recognition": ["long grey facade", "tall pale colonnade", "central balconies", "raised attic and two flags"],
+      "references": ["https://vladikavkaz-osetia.ru/city/ustav.php", "https://upload.wikimedia.org/wikipedia/commons/1/1f/Dom_Pravitelstva.JPG"]
+    },
+    {
+      "id": "imperial", "label": "Гостиница «Империал»", "osmId": "way/331659798", "identityPoint": "node/7248441118", "style": "imperial", "bodyHeight": 9.7,
+      "heightMethod": "photo-estimate", "front": [[-72.26,-455.583],[-67.998,-419.322]],
+      "viewTarget": [-70.1,-437.4], "viewFrom": [-41,-441], "pitch": 0.13,
+      "recognition": ["ochre brick and ivory stucco", "two central wrought-iron balconies", "raised central attic", "striped ground storey"],
+      "references": ["https://www.intourist-ossetia.ru/pages/1", "https://www.advantour.com/img/russia/vladikavkaz/imperial.jpg"]
+    },
+    {
+      "id": "museum", "label": "Особняк Ходякова · музей", "osmId": "way/142886679", "style": "museum", "bodyHeight": 9.2,
+      "heightMethod": "photo-estimate", "front": [[-54.225,-322.104],[-51.193,-298.819]],
+      "viewTarget": [-52.7,-310.5], "viewFrom": [-28,-314], "pitch": 0.16,
+      "recognition": ["pale brick above red-brick ground floor", "green window frames", "two balconies", "curved Art Nouveau parapet and tall gate"],
+      "references": ["https://okn.alania.gov.ru/node/1939", "https://xn--80aaaujekkmhb8etb1i.xn--p1ai/o-muzee/", "https://cdn.ruwiki.ru/commonswiki/files/thumb/2/25/National_Museum_of_North_Ossetia.jpg/1200px-National_Museum_of_North_Ossetia.jpg"]
+    },
+    {
+      "id": "mosque", "label": "Мечеть Мухтарова", "osmId": "way/181081922", "style": "mosque", "bodyHeight": 10.4,
+      "heightMethod": "photo-estimate; minaret silhouette approximately 33m", "front": [[-452.557,-138.215],[-436.94,-140.858]],
+      "viewTarget": [-444.7,-138.5], "viewFrom": [-428,-174], "pitch": 0.21,
+      "recognition": ["two octagonal minarets", "red brick and pale stone bands", "pointed entrance arch", "turquoise dome and roofline crenellations"],
+      "references": ["https://okn.alania.gov.ru/news/329", "https://creative-ossetia.ru/mechet", "https://geocaching.su/photos/areas/73952.jpg"]
+    }
+  ]
+}

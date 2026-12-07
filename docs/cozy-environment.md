@@ -1,0 +1,7 @@
+# Cozy environment pass
+
+The isometric Canvas scene uses original Blender-rendered models for all 23 surrounding mapped building footprints. Each has two independent views, the prior `genericElevation()` height and floor count, and simple stylized windows and a roof. Most of these heights and all decorative details are estimates; the buildings are not photo-verified reconstructions. The original map geometry, its OpenStreetMap attribution and collision polygons remain authoritative.
+
+Four small low-poly flower clusters are rendered in both views and composited into the existing flowerbed polygons. Pavement, curbs, rails and road surfaces use code-drawn isometric shapes in a warmer matching palette; lane dashes are illustrative rather than surveyed. World coordinates, tram tracks and walkable routes are unchanged. The result is a Canvas scene combining pre-rendered 3D sprites and projected ground art, not a fully real-time 3D scene.
+
+To reproduce, run `node scripts/export-cozy-context.mjs`, then in background Blender `blender --factory-startup -b -t 4 --python-exit-code 1 --python scripts/blender/render-cozy-context.py` and `blender --factory-startup -b -t 2 --python-exit-code 1 --python scripts/blender/render-cozy-flowers.py`. Finally run `python scripts/prepare-cozy-environment.py`; it checks transparent padding, retains pivots, resizes oversized context views to 12 pixels per metre and records file hashes. No user photographs or third-party meshes are included in these models.

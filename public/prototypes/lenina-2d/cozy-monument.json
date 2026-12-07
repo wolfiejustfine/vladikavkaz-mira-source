@@ -1,0 +1,16 @@
+{
+  "asset": "monument",
+  "pixelsPerMeter": 32,
+  "anchor": [
+    220.0004,
+    235.5642
+  ],
+  "view": 1,
+  "source": "scripts/blender/render-cozy-square.py",
+  "size": [
+    440,
+    348
+  ],
+  "file": "cozy-monument.webp",
+  "sha256": "71062dfd753f89db83118acba4fa46dda0ceb1a07afcfd770b9747da0750f682"
+}

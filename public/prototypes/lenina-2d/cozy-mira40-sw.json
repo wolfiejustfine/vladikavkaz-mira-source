@@ -1,0 +1,77 @@
+{
+  "asset": "mira40",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    327.9999,
+    168.2939
+  ],
+  "view": -1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    625,
+    324
+  ],
+  "file": "cozy-mira40-sw.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira40",
+    "template": "corner-turret",
+    "floorHeight": 4.3,
+    "wingBays": 7,
+    "windowWidth": 0.5,
+    "windowShape": "segmental",
+    "colors": {
+      "wall": "#c4cda6",
+      "trim": "#f3eddf",
+      "accent": "#9eab8c",
+      "roof": "#8c9692"
+    },
+    "details": {
+      "balconies": true,
+      "awnings": false,
+      "parapet": false,
+      "ornament": true,
+      "rustication": true,
+      "shutters": false,
+      "turret": true
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -20.732999999999997,
+          -15.685999999999979
+        ],
+        [
+          -15.892999999999994,
+          18.864000000000004
+        ],
+        [
+          20.733000000000004,
+          12.609000000000009
+        ],
+        [
+          19.55900000000001,
+          5.088000000000022
+        ],
+        [
+          1.6210000000000093,
+          7.666000000000025
+        ],
+        [
+          -2.542999999999992,
+          -18.863999999999976
+        ]
+      ],
+      "height": 8.6,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    56.468999999999994,
+    -161.3
+  ],
+  "sha256": "de81de86f5d5cd9a3dde89039164248d23c2eea13b8fa14fdfff5bbd75dab81d"
+}

@@ -1,0 +1,397 @@
+{
+  "source": "scripts/blender/render-cozy-people-props.py",
+  "assets": {
+    "tree": {
+      "anchor": [
+        38.000274658203125,
+        160.21620559692383
+      ],
+      "pixelsPerMeter": 19.692307692307693,
+      "view": 1,
+      "file": "cozy-prop-tree.webp",
+      "size": [
+        82,
+        165
+      ],
+      "sha256": "1fc564d1b3dad0c5ae27dcbfdc55731765e30fa00d9fe22949d3f2d97897646b"
+    },
+    "tree-sw": {
+      "anchor": [
+        37.999732971191406,
+        164.21620559692383
+      ],
+      "pixelsPerMeter": 19.692307692307693,
+      "view": -1,
+      "file": "cozy-prop-tree-sw.webp",
+      "size": [
+        74,
+        169
+      ],
+      "sha256": "cab6905f53a8898693a5555906219d7405055c74e71aaffd00a6df20f173e96a"
+    },
+    "pine": {
+      "anchor": [
+        54.000274658203125,
+        154.21620559692383
+      ],
+      "pixelsPerMeter": 19.692307692307693,
+      "view": 1,
+      "file": "cozy-prop-pine.webp",
+      "size": [
+        108,
+        167
+      ],
+      "sha256": "17cb39c4951d0106c50229f80067b7ffb2bd0d7fea81d24fa1c0b88f10531dcd"
+    },
+    "pine-sw": {
+      "anchor": [
+        53.999732971191406,
+        154.21620559692383
+      ],
+      "pixelsPerMeter": 19.692307692307693,
+      "view": -1,
+      "file": "cozy-prop-pine-sw.webp",
+      "size": [
+        108,
+        167
+      ],
+      "sha256": "2eb908cd0ce4b8780e76479c9892dd12aed46e13eb9b2d9ab0c67af6fda94acf"
+    },
+    "shrub": {
+      "anchor": [
+        54.001190185546875,
+        76.90117263793945
+      ],
+      "pixelsPerMeter": 85.33333333333333,
+      "view": 1,
+      "file": "cozy-prop-shrub.webp",
+      "size": [
+        108,
+        105
+      ],
+      "sha256": "691b3e661348b0bf4b7a36f3723340ee1e1f88913b6639390a8886095062b38c"
+    },
+    "shrub-sw": {
+      "anchor": [
+        53.998817443847656,
+        76.90117263793945
+      ],
+      "pixelsPerMeter": 85.33333333333333,
+      "view": -1,
+      "file": "cozy-prop-shrub-sw.webp",
+      "size": [
+        108,
+        105
+      ],
+      "sha256": "120fe9902b72f52fcd412a6c7c33b1d47e12d4f90dd20747267872aadbb4a0b0"
+    },
+    "hedge": {
+      "anchor": [
+        72.00039672851562,
+        61.63372802734375
+      ],
+      "pixelsPerMeter": 28.444444444444443,
+      "view": 1,
+      "file": "cozy-prop-hedge.webp",
+      "size": [
+        144,
+        99
+      ],
+      "sha256": "15acb277a3b8eaf8cc3235f727edecf7409e0d673471806097180f542da83b80"
+    },
+    "hedge-sw": {
+      "anchor": [
+        71.99960327148438,
+        61.63372802734375
+      ],
+      "pixelsPerMeter": 28.444444444444443,
+      "view": -1,
+      "file": "cozy-prop-hedge-sw.webp",
+      "size": [
+        144,
+        99
+      ],
+      "sha256": "284f019635adbbab836dfb23e6b64fc197dfabccc80f1e4019e56b8859aac025"
+    },
+    "hedge-1": {
+      "anchor": [
+        72.00039672851562,
+        61.63372802734375
+      ],
+      "pixelsPerMeter": 28.444444444444443,
+      "view": 1,
+      "file": "cozy-prop-hedge-1.webp",
+      "size": [
+        144,
+        99
+      ],
+      "sha256": "f5f5bbe4d5c4b0dbb5973810799a394ee49e76ae457f44175806aca3272ab11d"
+    },
+    "hedge-1-sw": {
+      "anchor": [
+        71.99960327148438,
+        61.63372802734375
+      ],
+      "pixelsPerMeter": 28.444444444444443,
+      "view": -1,
+      "file": "cozy-prop-hedge-1-sw.webp",
+      "size": [
+        144,
+        99
+      ],
+      "sha256": "bd68f4082d4e23f2646a3735abb8a0283cda99db458d3b5094095c2d1bb03278"
+    },
+    "bench": {
+      "anchor": [
+        73.00088500976562,
+        109.4258804321289
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": 1,
+      "file": "cozy-prop-bench.webp",
+      "size": [
+        148,
+        141
+      ],
+      "sha256": "64ec77c1292e821f55e2bbb849c5434f4c3137c6e81813154acbb1b3b6224600"
+    },
+    "bench-sw": {
+      "anchor": [
+        74.99911499023438,
+        109.4258804321289
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": -1,
+      "file": "cozy-prop-bench-sw.webp",
+      "size": [
+        148,
+        141
+      ],
+      "sha256": "d11e72ceec21c4704de251edc78a2473efbf855c6c25e70b0c7b1d18681da2ad"
+    },
+    "bench-1": {
+      "anchor": [
+        75.00088500976562,
+        109.4258804321289
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": 1,
+      "file": "cozy-prop-bench-1.webp",
+      "size": [
+        148,
+        141
+      ],
+      "sha256": "156000ade47ac15491f84cc5f92f7c5c227a4ceee0d3f86b1f0bb113decf8945"
+    },
+    "bench-1-sw": {
+      "anchor": [
+        74.99911499023438,
+        95.4258804321289
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": -1,
+      "file": "cozy-prop-bench-1-sw.webp",
+      "size": [
+        148,
+        127
+      ],
+      "sha256": "3974b694c52ec2cfde7c19c304d99a880a037f6a5afc377412db057216fc4761"
+    },
+    "bench-2": {
+      "anchor": [
+        75.00088500976562,
+        95.4258804321289
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": 1,
+      "file": "cozy-prop-bench-2.webp",
+      "size": [
+        148,
+        127
+      ],
+      "sha256": "3d0ca2c146877a6cda68454dbd54da649f0eb4fe4aa22db637b2b19e04b8ec7e"
+    },
+    "bench-2-sw": {
+      "anchor": [
+        72.99911499023438,
+        95.4258804321289
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": -1,
+      "file": "cozy-prop-bench-2-sw.webp",
+      "size": [
+        148,
+        127
+      ],
+      "sha256": "f65baf7396a8ac9d925ea79c682cb771ef0650fdf3d9624a5b8fa356f504d39a"
+    },
+    "bench-3": {
+      "anchor": [
+        73.00088500976562,
+        95.4258804321289
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": 1,
+      "file": "cozy-prop-bench-3.webp",
+      "size": [
+        148,
+        127
+      ],
+      "sha256": "7ed966bf83fd4231d677a0da76ace37834adb4b16d02f57b2bf774d34f1023e8"
+    },
+    "bench-3-sw": {
+      "anchor": [
+        72.99911499023438,
+        109.4258804321289
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": -1,
+      "file": "cozy-prop-bench-3-sw.webp",
+      "size": [
+        148,
+        141
+      ],
+      "sha256": "fca5423d3c36cdba32ce2f29d277f110ffff77f7ec7b27860827bab9116f837d"
+    },
+    "lamp": {
+      "anchor": [
+        15.00042724609375,
+        161.90094757080078
+      ],
+      "pixelsPerMeter": 28.444444444444443,
+      "view": 1,
+      "file": "cozy-prop-lamp.webp",
+      "size": [
+        30,
+        170
+      ],
+      "sha256": "b6fe4b1bc973221f3dc15063c0a36a16c6adc58cfbfb2f658bc8368ef5e6be78"
+    },
+    "lamp-sw": {
+      "anchor": [
+        14.99957275390625,
+        161.90094757080078
+      ],
+      "pixelsPerMeter": 28.444444444444443,
+      "view": -1,
+      "file": "cozy-prop-lamp-sw.webp",
+      "size": [
+        30,
+        170
+      ],
+      "sha256": "3c16d27c7061fe06207431507c8a0f7b0661863b809ee16d20163b8a45d619f2"
+    },
+    "stop": {
+      "anchor": [
+        43.000701904296875,
+        165.6812744140625
+      ],
+      "pixelsPerMeter": 51.2,
+      "view": 1,
+      "file": "cozy-prop-stop.webp",
+      "size": [
+        86,
+        170
+      ],
+      "sha256": "29919aa2702d9f01e00b77f912f3f16080b84e9e3d06b9f6befec80828c2fd25"
+    },
+    "stop-sw": {
+      "anchor": [
+        42.999290466308594,
+        165.6812744140625
+      ],
+      "pixelsPerMeter": 51.2,
+      "view": -1,
+      "file": "cozy-prop-stop-sw.webp",
+      "size": [
+        86,
+        170
+      ],
+      "sha256": "cbcfe92fce95681545e4443e1278f83e75f49f601d0a7acac8acbbbe9f65986d"
+    },
+    "person-idle": {
+      "anchor": [
+        32.000885009765625,
+        137.51068115234375
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": 1,
+      "file": "cozy-prop-person-idle.webp",
+      "size": [
+        64,
+        152
+      ],
+      "sha256": "cb799b3b0f5ad1bc1072295d306f4cbf0dc20cde14da3eb09d70eb327035b895"
+    },
+    "person-idle-sw": {
+      "anchor": [
+        31.999114990234375,
+        136.51068115234375
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": -1,
+      "file": "cozy-prop-person-idle-sw.webp",
+      "size": [
+        64,
+        151
+      ],
+      "sha256": "85b81a0331c0a067de41d13510727384fc3c49a887419f04e2df45c5607cfcc2"
+    },
+    "person-left": {
+      "anchor": [
+        37.000885009765625,
+        137.51068115234375
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": 1,
+      "file": "cozy-prop-person-left.webp",
+      "size": [
+        74,
+        157
+      ],
+      "sha256": "5f62dc7097df041218c52eed19ab0e2c26adedf8e1feaeb48f2f651415dea4e0"
+    },
+    "person-left-sw": {
+      "anchor": [
+        31.999114990234375,
+        136.51068115234375
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": -1,
+      "file": "cozy-prop-person-left-sw.webp",
+      "size": [
+        70,
+        147
+      ],
+      "sha256": "c4be24d032ce9717ce0932c142c8220249bd62948af56ce338f4b86dadd40956"
+    },
+    "person-right": {
+      "anchor": [
+        38.000885009765625,
+        137.51068115234375
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": 1,
+      "file": "cozy-prop-person-right.webp",
+      "size": [
+        70,
+        148
+      ],
+      "sha256": "5868c3870414721ff4b4992eb9b7e769b8edb51642bafdab569e5ffcfd5f85f5"
+    },
+    "person-right-sw": {
+      "anchor": [
+        36.999114990234375,
+        136.51068115234375
+      ],
+      "pixelsPerMeter": 64.0,
+      "view": -1,
+      "file": "cozy-prop-person-right-sw.webp",
+      "size": [
+        74,
+        156
+      ],
+      "sha256": "d74e01b2b1196ba372c2bdf6cd4a2b16ec6059d515391c2349df8735a533381b"
+    }
+  }
+}

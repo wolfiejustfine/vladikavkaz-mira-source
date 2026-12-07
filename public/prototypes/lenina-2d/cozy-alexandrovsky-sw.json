@@ -1,0 +1,23 @@
+{
+  "asset": "alexandrovsky",
+  "pixelsPerMeter": 20,
+  "anchor": [
+    423.9997,
+    448.6026
+  ],
+  "cameraElevationDegrees": 30,
+  "cameraAzimuthDegrees": -45,
+  "source": "assets/blender/alexandrovsky.blend",
+  "gameOrigin": [
+    -108,
+    0,
+    -672
+  ],
+  "size": [
+    827,
+    667
+  ],
+  "file": "cozy-alexandrovsky-sw.webp",
+  "renderStyle": "Matte low-poly inspired material and lighting pass, derived from local authored model.",
+  "sha256": "0d82bb2b81eee3e37cdddb6d02b4f68a81bba3fe428cebe34fd5c49437912231"
+}

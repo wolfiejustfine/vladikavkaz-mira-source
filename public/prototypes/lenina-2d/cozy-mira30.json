@@ -1,0 +1,69 @@
+{
+  "asset": "mira30",
+  "pixelsPerMeter": 12.307692307692308,
+  "anchor": [
+    156.0002,
+    171.2939
+  ],
+  "view": 1,
+  "projection": "game-east-south-v1",
+  "source": "scripts/blender/render-cozy-square-facades.py",
+  "size": [
+    308,
+    252
+  ],
+  "file": "cozy-mira30.webp",
+  "renderConfig": {
+    "schemaVersion": 1,
+    "buildingId": "mira30",
+    "template": "shopfront-row",
+    "floorHeight": 3.9,
+    "wingBays": 10,
+    "windowWidth": 0.58,
+    "windowShape": "segmental",
+    "colors": {
+      "wall": "#d1b99f",
+      "trim": "#f6eedc",
+      "accent": "#ad9886",
+      "roof": "#8b7b6d"
+    },
+    "details": {
+      "balconies": false,
+      "awnings": false,
+      "parapet": false,
+      "ornament": true,
+      "rustication": false,
+      "shutters": true,
+      "turret": false
+    }
+  },
+  "sourceFootprint": [
+    {
+      "poly": [
+        [
+          -7.697499999999998,
+          -10.208999999999996
+        ],
+        [
+          -5.244500000000002,
+          11.920000000000002
+        ],
+        [
+          7.697500000000005,
+          9.921000000000003
+        ],
+        [
+          4.747500000000002,
+          -11.920000000000002
+        ]
+      ],
+      "height": 7.8,
+      "holes": []
+    }
+  ],
+  "geometryOrigin": [
+    60.5385,
+    -39.786
+  ],
+  "sha256": "c20f83c5dad35b17fc689932ca8e2b84579aa0fe27a2040b98d00937da8260b7"
+}
